@@ -1,0 +1,88 @@
+{"opt": "O0", "contender": "ghidra", "fn": "rng_next", "has_answer": true, "built": true, "games_same": 20, "games": 20}
+{"opt": "O0", "contender": "ghidra", "fn": "clampi", "has_answer": true, "built": true, "games_same": 20, "games": 20}
+{"opt": "O0", "contender": "ghidra", "fn": "sign", "has_answer": true, "built": true, "games_same": 20, "games": 20}
+{"opt": "O0", "contender": "ghidra", "fn": "make_world", "has_answer": false}
+{"opt": "O0", "contender": "ghidra", "fn": "spawn_boats", "has_answer": false}
+{"opt": "O0", "contender": "ghidra", "fn": "beam_hits", "has_answer": false}
+{"opt": "O0", "contender": "ghidra", "fn": "steer", "has_answer": false}
+{"opt": "O0", "contender": "ghidra", "fn": "move_boat", "has_answer": false}
+{"opt": "O0", "contender": "ghidra", "fn": "step", "has_answer": false}
+{"opt": "O0", "contender": "ghidra", "fn": "checksum", "has_answer": false}
+{"opt": "O0", "contender": "ghidra", "fn": "play", "has_answer": false}
+{"opt": "O0", "contender": "llm4decompile", "fn": "rng_next", "has_answer": true, "built": true, "games_same": 20, "games": 20}
+{"opt": "O0", "contender": "llm4decompile", "fn": "clampi", "has_answer": true, "built": true, "games_same": 20, "games": 20}
+{"opt": "O0", "contender": "llm4decompile", "fn": "sign", "has_answer": true, "built": true, "games_same": 20, "games": 20}
+{"opt": "O0", "contender": "llm4decompile", "fn": "make_world", "has_answer": true, "built": true, "games_same": 20, "games": 20}
+{"opt": "O0", "contender": "llm4decompile", "fn": "spawn_boats", "has_answer": true, "built": true, "games_same": 0, "games": 20}
+{"opt": "O0", "contender": "llm4decompile", "fn": "beam_hits", "has_answer": true, "built": true, "games_same": 9, "games": 20}
+{"opt": "O0", "contender": "llm4decompile", "fn": "steer", "has_answer": true, "built": true, "games_same": 0, "games": 20}
+{"opt": "O0", "contender": "llm4decompile", "fn": "move_boat", "has_answer": true, "built": true, "games_same": 20, "games": 20}
+{"opt": "O0", "contender": "llm4decompile", "fn": "step", "has_answer": true, "built": true, "games_same": 20, "games": 20}
+{"opt": "O0", "contender": "llm4decompile", "fn": "checksum", "has_answer": true, "built": true, "games_same": 0, "games": 20}
+{"opt": "O0", "contender": "llm4decompile", "fn": "play", "has_answer": true, "built": true, "games_same": 20, "games": 20}
+{"opt": "O0", "contender": "qwen", "fn": "rng_next", "has_answer": true, "built": true, "games_same": 20, "games": 20}
+{"opt": "O0", "contender": "qwen", "fn": "clampi", "has_answer": true, "built": true, "games_same": 20, "games": 20}
+{"opt": "O0", "contender": "qwen", "fn": "sign", "has_answer": true, "built": true, "games_same": 20, "games": 20}
+{"opt": "O0", "contender": "qwen", "fn": "make_world", "has_answer": false}
+{"opt": "O0", "contender": "qwen", "fn": "spawn_boats", "has_answer": false}
+{"opt": "O0", "contender": "qwen", "fn": "beam_hits", "has_answer": true, "built": true, "games_same": 7, "games": 20}
+{"opt": "O0", "contender": "qwen", "fn": "steer", "has_answer": true, "built": true, "games_same": 11, "games": 20}
+{"opt": "O0", "contender": "qwen", "fn": "move_boat", "has_answer": true, "built": true, "games_same": 0, "games": 20}
+{"opt": "O0", "contender": "qwen", "fn": "step", "has_answer": false}
+{"opt": "O0", "contender": "qwen", "fn": "checksum", "has_answer": true, "built": true, "games_same": 0, "games": 20}
+{"opt": "O0", "contender": "qwen", "fn": "play", "has_answer": true, "built": true, "games_same": 20, "games": 20}
+{"opt": "O0", "contender": "qwen-retry", "fn": "rng_next", "has_answer": true, "built": true, "games_same": 20, "games": 20}
+{"opt": "O0", "contender": "qwen-retry", "fn": "clampi", "has_answer": true, "built": true, "games_same": 20, "games": 20}
+{"opt": "O0", "contender": "qwen-retry", "fn": "sign", "has_answer": true, "built": true, "games_same": 20, "games": 20}
+{"opt": "O0", "contender": "qwen-retry", "fn": "make_world", "has_answer": true, "built": true, "games_same": 20, "games": 20}
+{"opt": "O0", "contender": "qwen-retry", "fn": "spawn_boats", "has_answer": false}
+{"opt": "O0", "contender": "qwen-retry", "fn": "beam_hits", "has_answer": true, "built": true, "games_same": 7, "games": 20}
+{"opt": "O0", "contender": "qwen-retry", "fn": "steer", "has_answer": true, "built": true, "games_same": 11, "games": 20}
+{"opt": "O0", "contender": "qwen-retry", "fn": "move_boat", "has_answer": true, "built": true, "games_same": 0, "games": 20}
+{"opt": "O0", "contender": "qwen-retry", "fn": "step", "has_answer": true, "built": true, "games_same": 16, "games": 20}
+{"opt": "O0", "contender": "qwen-retry", "fn": "checksum", "has_answer": true, "built": true, "games_same": 0, "games": 20}
+{"opt": "O0", "contender": "qwen-retry", "fn": "play", "has_answer": true, "built": true, "games_same": 20, "games": 20}
+{"opt": "O2", "contender": "ghidra", "fn": "rng_next", "has_answer": true, "built": true, "games_same": 20, "games": 20}
+{"opt": "O2", "contender": "ghidra", "fn": "clampi", "has_answer": true, "built": true, "games_same": 20, "games": 20}
+{"opt": "O2", "contender": "ghidra", "fn": "sign", "has_answer": true, "built": true, "games_same": 20, "games": 20}
+{"opt": "O2", "contender": "ghidra", "fn": "make_world", "has_answer": false}
+{"opt": "O2", "contender": "ghidra", "fn": "spawn_boats", "has_answer": false}
+{"opt": "O2", "contender": "ghidra", "fn": "beam_hits", "has_answer": false}
+{"opt": "O2", "contender": "ghidra", "fn": "steer", "has_answer": false}
+{"opt": "O2", "contender": "ghidra", "fn": "move_boat", "has_answer": false}
+{"opt": "O2", "contender": "ghidra", "fn": "step", "has_answer": false}
+{"opt": "O2", "contender": "ghidra", "fn": "checksum", "has_answer": false}
+{"opt": "O2", "contender": "ghidra", "fn": "play", "has_answer": false}
+{"opt": "O2", "contender": "llm4decompile", "fn": "rng_next", "has_answer": true, "built": true, "games_same": 20, "games": 20}
+{"opt": "O2", "contender": "llm4decompile", "fn": "clampi", "has_answer": true, "built": true, "games_same": 20, "games": 20}
+{"opt": "O2", "contender": "llm4decompile", "fn": "sign", "has_answer": true, "built": true, "games_same": 20, "games": 20}
+{"opt": "O2", "contender": "llm4decompile", "fn": "make_world", "has_answer": true, "built": true, "games_same": 0, "games": 20}
+{"opt": "O2", "contender": "llm4decompile", "fn": "spawn_boats", "has_answer": true, "built": true, "games_same": 0, "games": 20}
+{"opt": "O2", "contender": "llm4decompile", "fn": "beam_hits", "has_answer": true, "built": true, "games_same": 0, "games": 20}
+{"opt": "O2", "contender": "llm4decompile", "fn": "steer", "has_answer": true, "built": true, "games_same": 0, "games": 20}
+{"opt": "O2", "contender": "llm4decompile", "fn": "move_boat", "has_answer": true, "built": true, "games_same": 20, "games": 20}
+{"opt": "O2", "contender": "llm4decompile", "fn": "step", "has_answer": true, "built": true, "games_same": 20, "games": 20}
+{"opt": "O2", "contender": "llm4decompile", "fn": "checksum", "has_answer": true, "built": true, "games_same": 0, "games": 20}
+{"opt": "O2", "contender": "llm4decompile", "fn": "play", "has_answer": true, "built": true, "games_same": 0, "games": 20}
+{"opt": "O2", "contender": "qwen", "fn": "rng_next", "has_answer": true, "built": true, "games_same": 20, "games": 20}
+{"opt": "O2", "contender": "qwen", "fn": "clampi", "has_answer": true, "built": true, "games_same": 20, "games": 20}
+{"opt": "O2", "contender": "qwen", "fn": "sign", "has_answer": true, "built": true, "games_same": 12, "games": 20}
+{"opt": "O2", "contender": "qwen", "fn": "make_world", "has_answer": true, "built": true, "games_same": 0, "games": 20}
+{"opt": "O2", "contender": "qwen", "fn": "spawn_boats", "has_answer": true, "built": true, "games_same": 0, "games": 20}
+{"opt": "O2", "contender": "qwen", "fn": "beam_hits", "has_answer": true, "built": true, "games_same": 10, "games": 20}
+{"opt": "O2", "contender": "qwen", "fn": "steer", "has_answer": true, "built": true, "games_same": 0, "games": 20}
+{"opt": "O2", "contender": "qwen", "fn": "move_boat", "has_answer": true, "built": true, "games_same": 1, "games": 20}
+{"opt": "O2", "contender": "qwen", "fn": "step", "has_answer": false}
+{"opt": "O2", "contender": "qwen", "fn": "checksum", "has_answer": true, "built": true, "games_same": 0, "games": 20}
+{"opt": "O2", "contender": "qwen", "fn": "play", "has_answer": false}
+{"opt": "O2", "contender": "qwen-retry", "fn": "rng_next", "has_answer": true, "built": true, "games_same": 20, "games": 20}
+{"opt": "O2", "contender": "qwen-retry", "fn": "clampi", "has_answer": true, "built": true, "games_same": 20, "games": 20}
+{"opt": "O2", "contender": "qwen-retry", "fn": "sign", "has_answer": true, "built": true, "games_same": 12, "games": 20}
+{"opt": "O2", "contender": "qwen-retry", "fn": "make_world", "has_answer": true, "built": true, "games_same": 0, "games": 20}
+{"opt": "O2", "contender": "qwen-retry", "fn": "spawn_boats", "has_answer": true, "built": true, "games_same": 0, "games": 20}
+{"opt": "O2", "contender": "qwen-retry", "fn": "beam_hits", "has_answer": true, "built": true, "games_same": 10, "games": 20}
+{"opt": "O2", "contender": "qwen-retry", "fn": "steer", "has_answer": true, "built": true, "games_same": 0, "games": 20}
+{"opt": "O2", "contender": "qwen-retry", "fn": "move_boat", "has_answer": true, "built": true, "games_same": 1, "games": 20}
+{"opt": "O2", "contender": "qwen-retry", "fn": "step", "has_answer": true, "built": true, "games_same": 0, "games": 20}
+{"opt": "O2", "contender": "qwen-retry", "fn": "checksum", "has_answer": true, "built": true, "games_same": 0, "games": 20}
+{"opt": "O2", "contender": "qwen-retry", "fn": "play", "has_answer": false}

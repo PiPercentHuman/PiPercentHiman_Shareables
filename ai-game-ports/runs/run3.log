@@ -1,0 +1,38 @@
+qwen-retry    O2 steer        try 1: compiled=True  exact=False score=0.286
+qwen-retry    O2 steer        try 2: compiled=True  exact=False score=0.305
+qwen-retry    O2 steer        try 3: compiled=True  exact=False score=0.305
+qwen-retry    O2 checksum     try 1: compiled=True  exact=False score=0.163
+qwen-retry    O2 checksum     try 2: compiled=True  exact=False score=0.163
+qwen-retry    O2 checksum     try 3: compiled=True  exact=False score=0.163
+qwen-retry    O2 play         try 1: compiled=False exact=False score=0.000
+Traceback (most recent call last):
+  File "run.py", line 279, in <module>
+    run_ghidra() if c == "ghidra" else run_model(c)
+                                       ^^^^^^^^^^^^
+  File "run.py", line 176, in run_model
+    text, tin, tout, stop, secs = ask(model, msgs)
+                                  ^^^^^^^^^^^^^^^^
+  File "run.py", line 111, in ask
+    r = post("/v1/chat/completions", {"messages": messages_or_prompt, "max_tokens": MAX_OUT, "temperature": 0.0,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "run.py", line 102, in post
+    return json.load(urllib.request.urlopen(req, timeout=3600))      # an error raises: a failed call is never a result
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\urllib\request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\urllib\request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\urllib\request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\urllib\request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\urllib\request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\urllib\request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 400: Bad Request

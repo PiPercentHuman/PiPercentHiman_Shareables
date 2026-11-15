@@ -1,0 +1,24 @@
+{
+ "messages": [
+  {
+   "role": "user",
+   "content": "Below is one function from a small game, compiled for x86-64 with gcc -O0 (-fno-asynchronous-unwind-tables -ffunction-sections): its machine code (objdump, Intel syntax, relocations shown as 'reloc'), and the Ghidra decompiler's C for it. The game's header is given; keep its types and the prototype exactly:\n    uint32_t rng_next(uint32_t *s);\nWrite the C definition of rng_next so that compiling the game with it produces EXACTLY the same machine code. Reply with one C code block containing only that function.\n\nHeader (beacon.h):\n```c\n/* Beacon - a small ORIGINAL game made for this test (not a recreation of any existing game).\n   A lighthouse beam sweeps a grid of sea; boats drift; a boat caught in the beam turns for the harbour;\n   reefs sink boats. Headless and deterministic: a seed and a string of inputs give one final checksum.\n   This header is the only help a decompiler or a model gets besides the machine code: the shared types. */\n#ifndef BEACON_H\n#define BEACON_H\n#include <stdint.h>\n\n#define W 24\n#define H 16\n#define MAX_BOATS 12\n\nenum { SEA = 0, REEF = 1, HARBOUR = 2 };\n\ntypedef struct {\n    int16_t x, y;      /* position on the grid */\n    int8_t dx, dy;     /* heading, each -1..1 */\n    uint8_t alive;     /* 1 afloat, 0 sunk or home */\n    uint8_t home;      /* 1 reached the harbour */\n} Boat;\n\ntypedef struct {\n    uint8_t map[H][W];\n    Boat boats[MAX_BOATS];\n    int nboats;\n    int beam;          /* the beam's angle step, 0..15 */\n    int width;         /* the beam's width in steps */\n    uint32_t rng;\n    int saved, lost, ticks;\n} World;\n\nuint32_t rng_next(uint32_t *s);\nint clampi(int v, int lo, int hi);\nint sign(int v);\nvoid make_world(World *w, uint32_t seed);\nvoid spawn_boats(World *w, int n);\nint beam_hits(const World *w, int x, int y);\nvoid steer(World *w, Boat *b);\nvoid move_boat(World *w, Boat *b);\nvoid step(World *w, char input);\nuint32_t checksum(const World *w);\nuint32_t play(uint32_t seed, const char *inputs);\n\n#endif\n```\n\nMachine code of rng_next:\n```\npush rbp\nmov rbp,rsp\nmov QWORD PTR [rbp+0x10],rcx\nmov rax,QWORD PTR [rbp+0x10]\nmov eax,DWORD PTR [rax]\nimul eax,eax,0x19660d\nlea edx,[rax+0x3c6ef35f]\nmov rax,QWORD PTR [rbp+0x10]\nmov DWORD PTR [rax],edx\nmov rax,QWORD PTR [rbp+0x10]\nmov eax,DWORD PTR [rax]\nshr eax,0x8\npop rbp\nret\n```\n\nGhidra's C:\n```c\nuint rng_next(uint *param_1)\n\n{\n  *param_1 = *param_1 * 0x19660d + 0x3c6ef35f;\n  return *param_1 >> 8;\n}\n```\n"
+  },
+  {
+   "role": "assistant",
+   "content": "```c\nuint32_t rng_next(uint32_t *s) {\n    uint32_t next = *s * 0x19660d + 0x3c6ef35f;\n    *s = next;\n    return next >> 8;\n}\n```"
+  },
+  {
+   "role": "user",
+   "content": "That compiles to different machine code. Diff of the instructions (- original, + yours):\n--- original\n+++ candidate\n@@ -2,2 +2,3 @@\n mov rbp,rsp\n+sub rsp,0x10\n mov QWORD PTR [rbp+0x10],rcx\n@@ -6,9 +7,10 @@\n imul eax,eax,0x19660d\n-lea edx,[rax+0x3c6ef35f]\n+add eax,0x3c6ef35f\n+mov DWORD PTR [rbp-0x4],eax\n mov rax,QWORD PTR [rbp+0x10]\n+mov edx,DWORD PTR [rbp-0x4]\n mov DWORD PTR [rax],edx\n-mov rax,QWORD PTR [rbp+0x10]\n-mov eax,DWORD PTR [rax]\n+mov eax,DWORD PTR [rbp-0x4]\n shr eax,0x8\n-pop rbp\n+leave\n ret\n\nFix the C so it matches exactly. Reply with one C code block."
+  },
+  {
+   "role": "assistant",
+   "content": "```c\nuint32_t rng_next(uint32_t *s) {\n    uint32_t next = *s;\n    next = next * 0x19660d + 0x3c6ef35f;\n    *s = next;\n    return next >> 8;\n}\n```"
+  }
+ ],
+ "tokensIn": 1163,
+ "tokensOut": 75,
+ "stop": "stop",
+ "seconds": 2.1
+}

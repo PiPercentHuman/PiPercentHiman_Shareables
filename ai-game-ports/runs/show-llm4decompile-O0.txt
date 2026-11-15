@@ -1,0 +1,60 @@
+play()  -O0   original | llm4decompile
+  =  push rbp                           | push rbp
+  =  mov rbp,rsp                        | mov rbp,rsp
+  =  sub rsp,0x220                      | sub rsp,0x220
+  =  mov DWORD PTR [rbp+0x10],ecx       | mov DWORD PTR [rbp+0x10],ecx
+  =  mov QWORD PTR [rbp+0x18],rdx       | mov QWORD PTR [rbp+0x18],rdx
+  =  mov edx,DWORD PTR [rbp+0x10]       | mov edx,DWORD PTR [rbp+0x10]
+  =  lea rax,[rbp-0x200]                | lea rax,[rbp-0x200]
+  =  mov rcx,rax                        | mov rcx,rax
+  =  call <target>                      | call <target>
+  =  IMAGE_REL_AMD64_REL32 .text$make_w | IMAGE_REL_AMD64_REL32 .text$make_w
+  =  lea rax,[rbp-0x200]                | lea rax,[rbp-0x200]
+  =  mov edx,0x4                        | mov edx,0x4
+  =  mov rcx,rax                        | mov rcx,rax
+  =  call <target>                      | call <target>
+  =  IMAGE_REL_AMD64_REL32 .text$spawn_ | IMAGE_REL_AMD64_REL32 .text$spawn_
+  =  jmp <target>                       | jmp <target>
+  =  mov rax,QWORD PTR [rbp+0x18]       | mov rax,QWORD PTR [rbp+0x18]
+  =  lea rdx,[rax+0x1]                  | lea rdx,[rax+0x1]
+  =  mov QWORD PTR [rbp+0x18],rdx       | mov QWORD PTR [rbp+0x18],rdx
+  =  movzx eax,BYTE PTR [rax]           | movzx eax,BYTE PTR [rax]
+  =  movsx edx,al                       | movsx edx,al
+  =  lea rax,[rbp-0x200]                | lea rax,[rbp-0x200]
+  =  mov rcx,rax                        | mov rcx,rax
+  =  call <target>                      | call <target>
+  =  IMAGE_REL_AMD64_REL32 .text$step   | IMAGE_REL_AMD64_REL32 .text$step
+  =  mov rax,QWORD PTR [rbp+0x18]       | mov rax,QWORD PTR [rbp+0x18]
+  =  movzx eax,BYTE PTR [rax]           | movzx eax,BYTE PTR [rax]
+  =  test al,al                         | test al,al
+  =  jne <target>                       | jne <target>
+  =  lea rax,[rbp-0x200]                | lea rax,[rbp-0x200]
+  =  mov rcx,rax                        | mov rcx,rax
+  =  call <target>                      | call <target>
+  =  IMAGE_REL_AMD64_REL32 .text$checks | IMAGE_REL_AMD64_REL32 .text$checks
+  =  leave                              | leave
+  =  ret                                | ret
+  35 of 35 instructions the same   exact=True
+
+20 recorded games   original  | rebuilt from llm4decompile
+  seed 1   bbbb           65f2d97a  | 71d8f0fc  DIFFERENT
+  seed 2   b+b+b          88c2c883  | 18e277c5  DIFFERENT
+  seed 3   bb--bb         30ee412f  | c4ce3232  DIFFERENT
+  seed 5   bbbbbbbb       5787fd7f  | cc25ee69  DIFFERENT
+  seed 7   bb+b-bbb+++b   d08c9176  | ffabff08  DIFFERENT
+  seed 11  +-+-bbbb       9a647f6d  | 9ab60c31  DIFFERENT
+  seed 13  b-b-b-b-       9153fe7e  | 8cae9665  DIFFERENT
+  seed 17  bbbbbbbbbbbb   a301aef0  | 324f39cd  DIFFERENT
+  seed 19  ++++bb         c23a66fc  | 6160429c  DIFFERENT
+  seed 23  b.b.b.b.       0d420147  | dddaa3d8  DIFFERENT
+  seed 29  bbbbbbbbbbbbbbbbbbbb 90bbb3a7  | 303b52df  DIFFERENT
+  seed 31  b+b+b+b+b+b+   788900b7  | d3d41d9b  DIFFERENT
+  seed 37  -----bbbbb     7f89d336  | a3b7fa9d  DIFFERENT
+  seed 41  bbb+++bbb---   6eeee94e  | 5c9ed685  DIFFERENT
+  seed 43  b              2ea7fe31  | a00629b1  DIFFERENT
+  seed 47  bb..           c297ae6c  | 8b866c0d  DIFFERENT
+  seed 53  +b+b+b+b       6b4d9231  | d181b3e6  DIFFERENT
+  seed 59  bbbbbb------   8726065b  | dd513cf6  DIFFERENT
+  seed 61  b-b+b-b+       024b8bf0  | 58a89f01  DIFFERENT
+  seed 67  xxxxxxxxxbbb   68fb6f15  | fc19a85e  DIFFERENT
+  0 of 20 games the same

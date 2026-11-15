@@ -1,0 +1,76 @@
+qwen-retry    O0 rng_next     try 1: compiled=True  exact=False score=0.625
+qwen-retry    O0 rng_next     try 2: compiled=True  exact=False score=0.625
+qwen-retry    O0 rng_next     try 3: compiled=True  exact=False score=0.625
+qwen-retry    O0 clampi       try 1: compiled=True  exact=False score=0.611
+qwen-retry    O0 clampi       try 2: compiled=True  exact=False score=0.722
+qwen-retry    O0 clampi       try 3: compiled=True  exact=False score=0.611
+qwen-retry    O0 sign         try 1: compiled=True  exact=False score=0.357
+qwen-retry    O0 sign         try 2: compiled=True  exact=False score=0.357
+qwen-retry    O0 sign         try 3: compiled=True  exact=False score=0.357
+qwen-retry    O0 make_world   try 1: compiled=True  exact=False score=0.733
+qwen-retry    O0 make_world   try 2: compiled=True  exact=False score=0.733
+qwen-retry    O0 make_world   try 3: compiled=True  exact=False score=0.733
+qwen-retry    O0 spawn_boats  try 1: compiled=False exact=False score=0.000
+qwen-retry    O0 spawn_boats  try 2: compiled=False exact=False score=0.000
+qwen-retry    O0 spawn_boats  try 3: compiled=False exact=False score=0.000
+qwen-retry    O0 beam_hits    try 1: compiled=True  exact=False score=0.407
+qwen-retry    O0 beam_hits    try 2: compiled=True  exact=False score=0.407
+qwen-retry    O0 beam_hits    try 3: compiled=False exact=False score=0.000
+qwen-retry    O0 steer        try 1: compiled=True  exact=False score=0.789
+qwen-retry    O0 steer        try 2: compiled=True  exact=False score=0.789
+qwen-retry    O0 steer        try 3: compiled=True  exact=False score=0.789
+qwen-retry    O0 move_boat    try 1: compiled=True  exact=False score=0.611
+qwen-retry    O0 move_boat    try 2: compiled=True  exact=False score=0.611
+qwen-retry    O0 move_boat    try 3: compiled=True  exact=False score=0.611
+qwen-retry    O0 step         try 1: compiled=True  exact=False score=0.745
+qwen-retry    O0 step         try 2: compiled=True  exact=False score=0.745
+qwen-retry    O0 step         try 3: compiled=True  exact=False score=0.745
+qwen-retry    O0 checksum     try 1: compiled=True  exact=False score=0.200
+qwen-retry    O0 checksum     try 2: compiled=False exact=False score=0.000
+qwen-retry    O0 checksum     try 3: compiled=True  exact=False score=0.602
+qwen-retry    O0 play         try 1: compiled=True  exact=False score=0.957
+qwen-retry    O0 play         try 2: compiled=True  exact=False score=0.957
+qwen-retry    O0 play         try 3: compiled=True  exact=False score=0.957
+qwen-retry    O2 sign         try 1: compiled=True  exact=False score=0.308
+qwen-retry    O2 sign         try 2: compiled=True  exact=False score=0.308
+qwen-retry    O2 sign         try 3: compiled=True  exact=False score=0.308
+qwen-retry    O2 make_world   try 1: compiled=True  exact=False score=0.097
+qwen-retry    O2 make_world   try 2: compiled=True  exact=False score=0.097
+qwen-retry    O2 make_world   try 3: compiled=True  exact=False score=0.097
+qwen-retry    O2 spawn_boats  try 1: compiled=True  exact=False score=0.124
+qwen-retry    O2 spawn_boats  try 2: compiled=True  exact=False score=0.124
+qwen-retry    O2 spawn_boats  try 3: compiled=True  exact=False score=0.124
+qwen-retry    O2 beam_hits    try 1: compiled=True  exact=False score=0.218
+qwen-retry    O2 beam_hits    try 2: compiled=True  exact=False score=0.218
+qwen-retry    O2 beam_hits    try 3: compiled=True  exact=False score=0.255
+qwen-retry    O2 steer        try 1: compiled=True  exact=False score=0.190
+qwen-retry    O2 steer        try 2: compiled=False exact=False score=0.000
+qwen-retry    O2 steer        try 3: compiled=True  exact=False score=0.158
+qwen-retry    O2 move_boat    try 1: compiled=True  exact=False score=0.701
+qwen-retry    O2 move_boat    try 2: compiled=True  exact=False score=0.701
+qwen-retry    O2 move_boat    try 3: compiled=True  exact=False score=0.701
+qwen-retry    O2 step         try 1: compiled=True  exact=False score=0.438
+qwen-retry    O2 step         try 2: compiled=True  exact=False score=0.438
+qwen-retry    O2 step         try 3: compiled=True  exact=False score=0.438
+qwen-retry    O2 checksum     try 1: compiled=False exact=False score=0.000
+qwen-retry    O2 checksum     try 2: compiled=True  exact=False score=0.143
+qwen-retry    O2 checksum     try 3: compiled=True  exact=False score=0.473
+qwen-retry    O2 play         try 1: compiled=False exact=False score=0.000
+qwen-retry    O2 play         try 2: compiled=False exact=False score=0.000
+qwen-retry    O2 play         try 3: compiled=False exact=False score=0.000
+game O0 ghidra        used 3/11 built=True same 20/20
+game O0 llm4decompile used 11/11 built=True same 0/20
+game O0 qwen          used 8/11 built=True same 0/20
+game O0 qwen-retry    used 10/11 built=True same 0/20
+game O2 ghidra        used 3/11 built=True same 20/20
+game O2 llm4decompile used 11/11 built=True same 0/20
+game O2 qwen          used 9/11 built=True same 0/20
+game O2 qwen-retry    used 10/11 built=True same 0/20
+each O0 ghidra        behaves like the original in all 20 games: 3/11 ['rng_next', 'clampi', 'sign']
+each O0 llm4decompile behaves like the original in all 20 games: 7/11 ['rng_next', 'clampi', 'sign', 'make_world', 'move_boat', 'step', 'play']
+each O0 qwen          behaves like the original in all 20 games: 4/11 ['rng_next', 'clampi', 'sign', 'play']
+each O0 qwen-retry    behaves like the original in all 20 games: 5/11 ['rng_next', 'clampi', 'sign', 'make_world', 'play']
+each O2 ghidra        behaves like the original in all 20 games: 3/11 ['rng_next', 'clampi', 'sign']
+each O2 llm4decompile behaves like the original in all 20 games: 5/11 ['rng_next', 'clampi', 'sign', 'move_boat', 'step']
+each O2 qwen          behaves like the original in all 20 games: 2/11 ['rng_next', 'clampi']
+each O2 qwen-retry    behaves like the original in all 20 games: 2/11 ['rng_next', 'clampi']

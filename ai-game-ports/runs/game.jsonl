@@ -1,0 +1,8 @@
+{"opt": "O0", "contender": "ghidra", "functions_used": 3, "of": 11, "built": true, "games_same": 20, "games": 20, "error": ""}
+{"opt": "O0", "contender": "llm4decompile", "functions_used": 11, "of": 11, "built": true, "games_same": 0, "games": 20, "error": ""}
+{"opt": "O0", "contender": "qwen", "functions_used": 8, "of": 11, "built": true, "games_same": 0, "games": 20, "error": ""}
+{"opt": "O0", "contender": "qwen-retry", "functions_used": 10, "of": 11, "built": true, "games_same": 0, "games": 20, "error": ""}
+{"opt": "O2", "contender": "ghidra", "functions_used": 3, "of": 11, "built": true, "games_same": 20, "games": 20, "error": ""}
+{"opt": "O2", "contender": "llm4decompile", "functions_used": 11, "of": 11, "built": true, "games_same": 0, "games": 20, "error": ""}
+{"opt": "O2", "contender": "qwen", "functions_used": 9, "of": 11, "built": true, "games_same": 0, "games": 20, "error": ""}
+{"opt": "O2", "contender": "qwen-retry", "functions_used": 10, "of": 11, "built": true, "games_same": 0, "games": 20, "error": ""}

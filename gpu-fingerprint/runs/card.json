@@ -1,0 +1,7 @@
+{
+ "name": "NVIDIA GeForce RTX 3070 Laptop GPU",
+ "sms": 40,
+ "threads_per_sm": 1536,
+ "torch": "2.6.0+cu124",
+ "blocks": 240
+}

@@ -1,0 +1,568 @@
+{"layout_sms": 20, "threads_per_sm": 1536, "blocks": 120, "tensor": "emb", "numel": 65536, "corr_born": 0.4678759662766671, "corr_trained": 0.11621967953156123, "corr_unseen_rows": 0.3250169398163552, "unseen_rows": 178}
+{"layout_sms": 20, "threads_per_sm": 1536, "blocks": 120, "tensor": "mix", "numel": 262144, "corr_born": 0.11570594243330158, "corr_trained": 0.00826674851121556}
+{"layout_sms": 20, "threads_per_sm": 1536, "blocks": 120, "tensor": "out", "numel": 262144, "corr_born": 0.004059935118778502, "corr_trained": 0.0034543596654365996}
+{"layout_sms": 20, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.001660035786576314, "corr_trained": 0.005521055910861351}
+{"layout_sms": 22, "threads_per_sm": 1536, "blocks": 132, "tensor": "emb", "numel": 65536, "corr_born": 0.5144803794801551, "corr_trained": 0.12566689587380545, "corr_unseen_rows": 0.3711277874555257, "unseen_rows": 178}
+{"layout_sms": 22, "threads_per_sm": 1536, "blocks": 132, "tensor": "mix", "numel": 262144, "corr_born": 0.12531064379180415, "corr_trained": 0.011634123628392922}
+{"layout_sms": 22, "threads_per_sm": 1536, "blocks": 132, "tensor": "out", "numel": 262144, "corr_born": 0.125668870363625, "corr_trained": 0.0030758194200487666}
+{"layout_sms": 22, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.9999999999999687, "corr_trained": 0.3295897833658741}
+{"layout_sms": 24, "threads_per_sm": 1536, "blocks": 144, "tensor": "emb", "numel": 65536, "corr_born": 0.566527747339873, "corr_trained": 0.13265810741518416, "corr_unseen_rows": 0.4472174679102862, "unseen_rows": 178}
+{"layout_sms": 24, "threads_per_sm": 1536, "blocks": 144, "tensor": "mix", "numel": 262144, "corr_born": 0.14168157232738054, "corr_trained": 0.011637177709541865}
+{"layout_sms": 24, "threads_per_sm": 1536, "blocks": 144, "tensor": "out", "numel": 262144, "corr_born": 0.13818801040559792, "corr_trained": 0.004424488965383245}
+{"layout_sms": 24, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.9999999999999687, "corr_trained": 0.3295897833658741}
+{"layout_sms": 26, "threads_per_sm": 1536, "blocks": 156, "tensor": "emb", "numel": 65536, "corr_born": 0.6063633778513855, "corr_trained": 0.13345516857040973, "corr_unseen_rows": 0.4813101270432296, "unseen_rows": 178}
+{"layout_sms": 26, "threads_per_sm": 1536, "blocks": 156, "tensor": "mix", "numel": 262144, "corr_born": 0.14923298980546093, "corr_trained": 0.011549029620865733}
+{"layout_sms": 26, "threads_per_sm": 1536, "blocks": 156, "tensor": "out", "numel": 262144, "corr_born": 0.14932388604155755, "corr_trained": 0.005721363136183877}
+{"layout_sms": 26, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.9999999999999687, "corr_trained": 0.3295897833658741}
+{"layout_sms": 28, "threads_per_sm": 1536, "blocks": 168, "tensor": "emb", "numel": 65536, "corr_born": 0.6563540677523274, "corr_trained": 0.14456454553915388, "corr_unseen_rows": 0.5273628501647971, "unseen_rows": 178}
+{"layout_sms": 28, "threads_per_sm": 1536, "blocks": 168, "tensor": "mix", "numel": 262144, "corr_born": 0.16764708298289882, "corr_trained": 0.018314419390988903}
+{"layout_sms": 28, "threads_per_sm": 1536, "blocks": 168, "tensor": "out", "numel": 262144, "corr_born": 0.16186179600307782, "corr_trained": 0.00697128976388092}
+{"layout_sms": 28, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.9999999999999687, "corr_trained": 0.3295897833658741}
+{"layout_sms": 30, "threads_per_sm": 1536, "blocks": 180, "tensor": "emb", "numel": 65536, "corr_born": 0.7035441448816447, "corr_trained": 0.14872371595685985, "corr_unseen_rows": 0.5965392161416827, "unseen_rows": 178}
+{"layout_sms": 30, "threads_per_sm": 1536, "blocks": 180, "tensor": "mix", "numel": 262144, "corr_born": 0.17534694653129473, "corr_trained": 0.015651880652670022}
+{"layout_sms": 30, "threads_per_sm": 1536, "blocks": 180, "tensor": "out", "numel": 262144, "corr_born": 0.17484997289844884, "corr_trained": 0.004607663927565408}
+{"layout_sms": 30, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.9999999999999687, "corr_trained": 0.3295897833658741}
+{"layout_sms": 32, "threads_per_sm": 1536, "blocks": 192, "tensor": "emb", "numel": 65536, "corr_born": 0.7525313185621435, "corr_trained": 0.15105428908673668, "corr_unseen_rows": 0.6597744426498585, "unseen_rows": 178}
+{"layout_sms": 32, "threads_per_sm": 1536, "blocks": 192, "tensor": "mix", "numel": 262144, "corr_born": 0.18792888600304558, "corr_trained": 0.016684047818505885}
+{"layout_sms": 32, "threads_per_sm": 1536, "blocks": 192, "tensor": "out", "numel": 262144, "corr_born": 0.18614191550332024, "corr_trained": 0.006677337733647987}
+{"layout_sms": 32, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.9999999999999687, "corr_trained": 0.3295897833658741}
+{"layout_sms": 34, "threads_per_sm": 1536, "blocks": 204, "tensor": "emb", "numel": 65536, "corr_born": 0.7965136292039114, "corr_trained": 0.1526857190147752, "corr_unseen_rows": 0.7129331908441782, "unseen_rows": 178}
+{"layout_sms": 34, "threads_per_sm": 1536, "blocks": 204, "tensor": "mix", "numel": 262144, "corr_born": 0.20200309893372595, "corr_trained": 0.02100835769047389}
+{"layout_sms": 34, "threads_per_sm": 1536, "blocks": 204, "tensor": "out", "numel": 262144, "corr_born": 0.19804711469914962, "corr_trained": 0.0058741919092063525}
+{"layout_sms": 34, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.9999999999999687, "corr_trained": 0.3295897833658741}
+{"layout_sms": 36, "threads_per_sm": 1536, "blocks": 216, "tensor": "emb", "numel": 65536, "corr_born": 0.8441098422051618, "corr_trained": 0.15677481487258976, "corr_unseen_rows": 0.7810809678060869, "unseen_rows": 178}
+{"layout_sms": 36, "threads_per_sm": 1536, "blocks": 216, "tensor": "mix", "numel": 262144, "corr_born": 0.21149088646072697, "corr_trained": 0.017154810540700657}
+{"layout_sms": 36, "threads_per_sm": 1536, "blocks": 216, "tensor": "out", "numel": 262144, "corr_born": 0.21037411523229832, "corr_trained": 0.005594733463791637}
+{"layout_sms": 36, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.9999999999999687, "corr_trained": 0.3295897833658741}
+{"layout_sms": 38, "threads_per_sm": 1536, "blocks": 228, "tensor": "emb", "numel": 65536, "corr_born": 0.8902375904949648, "corr_trained": 0.1642482875506564, "corr_unseen_rows": 0.8421834977823406, "unseen_rows": 178}
+{"layout_sms": 38, "threads_per_sm": 1536, "blocks": 228, "tensor": "mix", "numel": 262144, "corr_born": 0.22390691067837087, "corr_trained": 0.022792221159490755}
+{"layout_sms": 38, "threads_per_sm": 1536, "blocks": 228, "tensor": "out", "numel": 262144, "corr_born": 0.2216111974959598, "corr_trained": 0.007821500721817013}
+{"layout_sms": 38, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.9999999999999687, "corr_trained": 0.3295897833658741}
+{"layout_sms": 40, "threads_per_sm": 1536, "blocks": 240, "tensor": "emb", "numel": 65536, "corr_born": 0.999999999999969, "corr_trained": 0.17077557270349358, "corr_unseen_rows": 0.9999999999986655, "unseen_rows": 178}
+{"layout_sms": 40, "threads_per_sm": 1536, "blocks": 240, "tensor": "mix", "numel": 262144, "corr_born": 0.9999999999999696, "corr_trained": 0.08215892399714676}
+{"layout_sms": 40, "threads_per_sm": 1536, "blocks": 240, "tensor": "out", "numel": 262144, "corr_born": 0.9999999999999691, "corr_trained": 0.04166752711894496}
+{"layout_sms": 40, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.9999999999999687, "corr_trained": 0.3295897833658741}
+{"layout_sms": 42, "threads_per_sm": 1536, "blocks": 252, "tensor": "emb", "numel": 65536, "corr_born": 0.936409043924414, "corr_trained": 0.16684775696174478, "corr_unseen_rows": 0.9086294588842061, "unseen_rows": 178}
+{"layout_sms": 42, "threads_per_sm": 1536, "blocks": 252, "tensor": "mix", "numel": 262144, "corr_born": 0.2367613714352219, "corr_trained": 0.01984981492785167}
+{"layout_sms": 42, "threads_per_sm": 1536, "blocks": 252, "tensor": "out", "numel": 262144, "corr_born": 0.23308105749104466, "corr_trained": 0.00605131551694904}
+{"layout_sms": 42, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.9999999999999687, "corr_trained": 0.3295897833658741}
+{"layout_sms": 44, "threads_per_sm": 1536, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 44, "threads_per_sm": 1536, "blocks": 264, "tensor": "mix", "numel": 262144, "corr_born": 0.2340884601262783, "corr_trained": 0.018278612930091895}
+{"layout_sms": 44, "threads_per_sm": 1536, "blocks": 264, "tensor": "out", "numel": 262144, "corr_born": 0.0019281987863978564, "corr_trained": 0.0014848323870666593}
+{"layout_sms": 44, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 46, "threads_per_sm": 1536, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 46, "threads_per_sm": 1536, "blocks": 276, "tensor": "mix", "numel": 262144, "corr_born": 0.23779075870988017, "corr_trained": 0.01995996219315148}
+{"layout_sms": 46, "threads_per_sm": 1536, "blocks": 276, "tensor": "out", "numel": 262144, "corr_born": -0.004606938520260889, "corr_trained": 0.0019139442889825695}
+{"layout_sms": 46, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 48, "threads_per_sm": 1536, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 48, "threads_per_sm": 1536, "blocks": 288, "tensor": "mix", "numel": 262144, "corr_born": 0.23438976217469443, "corr_trained": 0.019865781866571664}
+{"layout_sms": 48, "threads_per_sm": 1536, "blocks": 288, "tensor": "out", "numel": 262144, "corr_born": -0.005507441758104261, "corr_trained": 0.0017363528461006876}
+{"layout_sms": 48, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 50, "threads_per_sm": 1536, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 50, "threads_per_sm": 1536, "blocks": 300, "tensor": "mix", "numel": 262144, "corr_born": 0.23395589886213936, "corr_trained": 0.020055870618104668}
+{"layout_sms": 50, "threads_per_sm": 1536, "blocks": 300, "tensor": "out", "numel": 262144, "corr_born": -0.0007731794760285553, "corr_trained": -0.0006017465545464541}
+{"layout_sms": 50, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 52, "threads_per_sm": 1536, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 52, "threads_per_sm": 1536, "blocks": 312, "tensor": "mix", "numel": 262144, "corr_born": 0.23508463176292207, "corr_trained": 0.01859305762566563}
+{"layout_sms": 52, "threads_per_sm": 1536, "blocks": 312, "tensor": "out", "numel": 262144, "corr_born": 0.0020416443250714598, "corr_trained": 0.0001961266335886222}
+{"layout_sms": 52, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 54, "threads_per_sm": 1536, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 54, "threads_per_sm": 1536, "blocks": 324, "tensor": "mix", "numel": 262144, "corr_born": 0.23751457532359546, "corr_trained": 0.018889632642482057}
+{"layout_sms": 54, "threads_per_sm": 1536, "blocks": 324, "tensor": "out", "numel": 262144, "corr_born": -0.002276116528444754, "corr_trained": 0.00017894759071703016}
+{"layout_sms": 54, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 56, "threads_per_sm": 1536, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 56, "threads_per_sm": 1536, "blocks": 336, "tensor": "mix", "numel": 262144, "corr_born": 0.23443309884279834, "corr_trained": 0.019037515470017214}
+{"layout_sms": 56, "threads_per_sm": 1536, "blocks": 336, "tensor": "out", "numel": 262144, "corr_born": -0.002531726897344027, "corr_trained": 0.0009790889015831254}
+{"layout_sms": 56, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 58, "threads_per_sm": 1536, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 58, "threads_per_sm": 1536, "blocks": 348, "tensor": "mix", "numel": 262144, "corr_born": 0.23541551022301693, "corr_trained": 0.02363605371846693}
+{"layout_sms": 58, "threads_per_sm": 1536, "blocks": 348, "tensor": "out", "numel": 262144, "corr_born": -0.0001401220420646823, "corr_trained": 0.002171795906158261}
+{"layout_sms": 58, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 60, "threads_per_sm": 1536, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 60, "threads_per_sm": 1536, "blocks": 360, "tensor": "mix", "numel": 262144, "corr_born": 0.23507663290036962, "corr_trained": 0.020111678563074734}
+{"layout_sms": 60, "threads_per_sm": 1536, "blocks": 360, "tensor": "out", "numel": 262144, "corr_born": -0.0030667415995651952, "corr_trained": 0.0004392738707688652}
+{"layout_sms": 60, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 62, "threads_per_sm": 1536, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 62, "threads_per_sm": 1536, "blocks": 372, "tensor": "mix", "numel": 262144, "corr_born": 0.23663286218417146, "corr_trained": 0.018718402506801603}
+{"layout_sms": 62, "threads_per_sm": 1536, "blocks": 372, "tensor": "out", "numel": 262144, "corr_born": -0.00034506039045655154, "corr_trained": 0.002098137971648469}
+{"layout_sms": 62, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 64, "threads_per_sm": 1536, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 64, "threads_per_sm": 1536, "blocks": 384, "tensor": "mix", "numel": 262144, "corr_born": 0.23659944740424063, "corr_trained": 0.019729385516081114}
+{"layout_sms": 64, "threads_per_sm": 1536, "blocks": 384, "tensor": "out", "numel": 262144, "corr_born": -0.00422020698926788, "corr_trained": 0.0017168261508494053}
+{"layout_sms": 64, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 66, "threads_per_sm": 1536, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 66, "threads_per_sm": 1536, "blocks": 396, "tensor": "mix", "numel": 262144, "corr_born": 0.23501717883358983, "corr_trained": 0.018503706301903254}
+{"layout_sms": 66, "threads_per_sm": 1536, "blocks": 396, "tensor": "out", "numel": 262144, "corr_born": 0.0005801753366196427, "corr_trained": 0.0015242400340685083}
+{"layout_sms": 66, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 68, "threads_per_sm": 1536, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 68, "threads_per_sm": 1536, "blocks": 408, "tensor": "mix", "numel": 262144, "corr_born": 0.23540826432688242, "corr_trained": 0.01950925294936813}
+{"layout_sms": 68, "threads_per_sm": 1536, "blocks": 408, "tensor": "out", "numel": 262144, "corr_born": -0.0008491781694753491, "corr_trained": -0.00010595796145771927}
+{"layout_sms": 68, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 70, "threads_per_sm": 1536, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 70, "threads_per_sm": 1536, "blocks": 420, "tensor": "mix", "numel": 262144, "corr_born": 0.2369455277319737, "corr_trained": 0.020401078348970092}
+{"layout_sms": 70, "threads_per_sm": 1536, "blocks": 420, "tensor": "out", "numel": 262144, "corr_born": -0.0008638318874089202, "corr_trained": 6.942906601911948e-06}
+{"layout_sms": 70, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 72, "threads_per_sm": 1536, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 72, "threads_per_sm": 1536, "blocks": 432, "tensor": "mix", "numel": 262144, "corr_born": 0.23620443031238025, "corr_trained": 0.0191774491785941}
+{"layout_sms": 72, "threads_per_sm": 1536, "blocks": 432, "tensor": "out", "numel": 262144, "corr_born": -0.0010455998313717262, "corr_trained": -0.0009969895622018935}
+{"layout_sms": 72, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 74, "threads_per_sm": 1536, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 74, "threads_per_sm": 1536, "blocks": 444, "tensor": "mix", "numel": 262144, "corr_born": 0.23710763134459178, "corr_trained": 0.019289348803718437}
+{"layout_sms": 74, "threads_per_sm": 1536, "blocks": 444, "tensor": "out", "numel": 262144, "corr_born": -0.0025065043131054653, "corr_trained": 4.426503444794021e-05}
+{"layout_sms": 74, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 76, "threads_per_sm": 1536, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 76, "threads_per_sm": 1536, "blocks": 456, "tensor": "mix", "numel": 262144, "corr_born": 0.23654045752098174, "corr_trained": 0.021845868617383895}
+{"layout_sms": 76, "threads_per_sm": 1536, "blocks": 456, "tensor": "out", "numel": 262144, "corr_born": 0.0015825047180779129, "corr_trained": 0.00019855502803275401}
+{"layout_sms": 76, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 78, "threads_per_sm": 1536, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 78, "threads_per_sm": 1536, "blocks": 468, "tensor": "mix", "numel": 262144, "corr_born": 0.23725732252722087, "corr_trained": 0.021489669388063005}
+{"layout_sms": 78, "threads_per_sm": 1536, "blocks": 468, "tensor": "out", "numel": 262144, "corr_born": 0.0007541299649049715, "corr_trained": 0.0007858544263919929}
+{"layout_sms": 78, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 80, "threads_per_sm": 1536, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 80, "threads_per_sm": 1536, "blocks": 480, "tensor": "mix", "numel": 262144, "corr_born": 0.23493693306364313, "corr_trained": 0.020567148933201326}
+{"layout_sms": 80, "threads_per_sm": 1536, "blocks": 480, "tensor": "out", "numel": 262144, "corr_born": 0.0006595094270161421, "corr_trained": 0.0005572368842756559}
+{"layout_sms": 80, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 82, "threads_per_sm": 1536, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 82, "threads_per_sm": 1536, "blocks": 492, "tensor": "mix", "numel": 262144, "corr_born": 0.23433177829099888, "corr_trained": 0.01989896260340715}
+{"layout_sms": 82, "threads_per_sm": 1536, "blocks": 492, "tensor": "out", "numel": 262144, "corr_born": -0.0004420782756262399, "corr_trained": 0.0011069320406417252}
+{"layout_sms": 82, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 84, "threads_per_sm": 1536, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 84, "threads_per_sm": 1536, "blocks": 504, "tensor": "mix", "numel": 262144, "corr_born": 0.23233869146095337, "corr_trained": 0.018650463120091314}
+{"layout_sms": 84, "threads_per_sm": 1536, "blocks": 504, "tensor": "out", "numel": 262144, "corr_born": 0.0008269594203471616, "corr_trained": 7.168817184495291e-05}
+{"layout_sms": 84, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 86, "threads_per_sm": 1536, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 86, "threads_per_sm": 1536, "blocks": 516, "tensor": "mix", "numel": 262144, "corr_born": 0.23404195016066023, "corr_trained": 0.019004132556413273}
+{"layout_sms": 86, "threads_per_sm": 1536, "blocks": 516, "tensor": "out", "numel": 262144, "corr_born": -0.0015580689527200406, "corr_trained": 0.001241327696135116}
+{"layout_sms": 86, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 88, "threads_per_sm": 1536, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 88, "threads_per_sm": 1536, "blocks": 528, "tensor": "mix", "numel": 262144, "corr_born": 0.23513955010757584, "corr_trained": 0.020509915952079384}
+{"layout_sms": 88, "threads_per_sm": 1536, "blocks": 528, "tensor": "out", "numel": 262144, "corr_born": -0.0005024686456626378, "corr_trained": 0.0011235773421515076}
+{"layout_sms": 88, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 90, "threads_per_sm": 1536, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 90, "threads_per_sm": 1536, "blocks": 540, "tensor": "mix", "numel": 262144, "corr_born": 0.23445370681553948, "corr_trained": 0.01912838108051492}
+{"layout_sms": 90, "threads_per_sm": 1536, "blocks": 540, "tensor": "out", "numel": 262144, "corr_born": 0.00010653034719912511, "corr_trained": 0.0011227171938310812}
+{"layout_sms": 90, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 92, "threads_per_sm": 1536, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 92, "threads_per_sm": 1536, "blocks": 552, "tensor": "mix", "numel": 262144, "corr_born": 0.23273170925696157, "corr_trained": 0.020213566004983665}
+{"layout_sms": 92, "threads_per_sm": 1536, "blocks": 552, "tensor": "out", "numel": 262144, "corr_born": 0.0003298013783939264, "corr_trained": 0.000549395344215934}
+{"layout_sms": 92, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 94, "threads_per_sm": 1536, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 94, "threads_per_sm": 1536, "blocks": 564, "tensor": "mix", "numel": 262144, "corr_born": 0.2347345516961622, "corr_trained": 0.02083395888684794}
+{"layout_sms": 94, "threads_per_sm": 1536, "blocks": 564, "tensor": "out", "numel": 262144, "corr_born": 0.002321631579338524, "corr_trained": 0.0017078006190796625}
+{"layout_sms": 94, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 96, "threads_per_sm": 1536, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 96, "threads_per_sm": 1536, "blocks": 576, "tensor": "mix", "numel": 262144, "corr_born": 0.23516687367980646, "corr_trained": 0.01847575982561003}
+{"layout_sms": 96, "threads_per_sm": 1536, "blocks": 576, "tensor": "out", "numel": 262144, "corr_born": 0.0022316031868527906, "corr_trained": 0.0017884471622452891}
+{"layout_sms": 96, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 98, "threads_per_sm": 1536, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 98, "threads_per_sm": 1536, "blocks": 588, "tensor": "mix", "numel": 262144, "corr_born": 0.23666772405455536, "corr_trained": 0.020372320397795733}
+{"layout_sms": 98, "threads_per_sm": 1536, "blocks": 588, "tensor": "out", "numel": 262144, "corr_born": 0.0016172806004162603, "corr_trained": -0.0002764374318483757}
+{"layout_sms": 98, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 100, "threads_per_sm": 1536, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 100, "threads_per_sm": 1536, "blocks": 600, "tensor": "mix", "numel": 262144, "corr_born": 0.23424706442480742, "corr_trained": 0.020366630870587682}
+{"layout_sms": 100, "threads_per_sm": 1536, "blocks": 600, "tensor": "out", "numel": 262144, "corr_born": -0.0015035302170253065, "corr_trained": 0.0002960704634679542}
+{"layout_sms": 100, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 102, "threads_per_sm": 1536, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 102, "threads_per_sm": 1536, "blocks": 612, "tensor": "mix", "numel": 262144, "corr_born": 0.23570710673066203, "corr_trained": 0.01996114046681798}
+{"layout_sms": 102, "threads_per_sm": 1536, "blocks": 612, "tensor": "out", "numel": 262144, "corr_born": -0.00022228274291522323, "corr_trained": 0.0002061741398975793}
+{"layout_sms": 102, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 104, "threads_per_sm": 1536, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 104, "threads_per_sm": 1536, "blocks": 624, "tensor": "mix", "numel": 262144, "corr_born": 0.2330995897244455, "corr_trained": 0.01711086308230303}
+{"layout_sms": 104, "threads_per_sm": 1536, "blocks": 624, "tensor": "out", "numel": 262144, "corr_born": -0.0004147790603825948, "corr_trained": 0.00023523360077099556}
+{"layout_sms": 104, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 106, "threads_per_sm": 1536, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 106, "threads_per_sm": 1536, "blocks": 636, "tensor": "mix", "numel": 262144, "corr_born": 0.2336306327685666, "corr_trained": 0.02110943192309321}
+{"layout_sms": 106, "threads_per_sm": 1536, "blocks": 636, "tensor": "out", "numel": 262144, "corr_born": 0.0021049811273230537, "corr_trained": 0.0010993751694451767}
+{"layout_sms": 106, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 108, "threads_per_sm": 1536, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 108, "threads_per_sm": 1536, "blocks": 648, "tensor": "mix", "numel": 262144, "corr_born": 0.2342021569077508, "corr_trained": 0.01524327821836751}
+{"layout_sms": 108, "threads_per_sm": 1536, "blocks": 648, "tensor": "out", "numel": 262144, "corr_born": -0.0018250829932612111, "corr_trained": 0.0010388883799020703}
+{"layout_sms": 108, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 110, "threads_per_sm": 1536, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 110, "threads_per_sm": 1536, "blocks": 660, "tensor": "mix", "numel": 262144, "corr_born": 0.23439782812513302, "corr_trained": 0.01970015220999156}
+{"layout_sms": 110, "threads_per_sm": 1536, "blocks": 660, "tensor": "out", "numel": 262144, "corr_born": 0.001554553511628501, "corr_trained": 0.0002375151818190015}
+{"layout_sms": 110, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 112, "threads_per_sm": 1536, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 112, "threads_per_sm": 1536, "blocks": 672, "tensor": "mix", "numel": 262144, "corr_born": 0.2350877385281171, "corr_trained": 0.01933529676330412}
+{"layout_sms": 112, "threads_per_sm": 1536, "blocks": 672, "tensor": "out", "numel": 262144, "corr_born": 0.0024219234614369267, "corr_trained": 0.00021364585641114325}
+{"layout_sms": 112, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 114, "threads_per_sm": 1536, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 114, "threads_per_sm": 1536, "blocks": 684, "tensor": "mix", "numel": 262144, "corr_born": 0.23476536820487787, "corr_trained": 0.020760379727480818}
+{"layout_sms": 114, "threads_per_sm": 1536, "blocks": 684, "tensor": "out", "numel": 262144, "corr_born": -0.0001599939226124181, "corr_trained": 0.0003493465091040573}
+{"layout_sms": 114, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 116, "threads_per_sm": 1536, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 116, "threads_per_sm": 1536, "blocks": 696, "tensor": "mix", "numel": 262144, "corr_born": 0.23396789763878198, "corr_trained": 0.019067160633050834}
+{"layout_sms": 116, "threads_per_sm": 1536, "blocks": 696, "tensor": "out", "numel": 262144, "corr_born": 0.0010716539344445134, "corr_trained": -0.0002962124576680935}
+{"layout_sms": 116, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 118, "threads_per_sm": 1536, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 118, "threads_per_sm": 1536, "blocks": 708, "tensor": "mix", "numel": 262144, "corr_born": 0.23461749218170377, "corr_trained": 0.018909802176988455}
+{"layout_sms": 118, "threads_per_sm": 1536, "blocks": 708, "tensor": "out", "numel": 262144, "corr_born": 0.0012000023292662123, "corr_trained": 0.0006279137954507865}
+{"layout_sms": 118, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 120, "threads_per_sm": 1536, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 120, "threads_per_sm": 1536, "blocks": 720, "tensor": "mix", "numel": 262144, "corr_born": 0.23341530195880913, "corr_trained": 0.018131332365699856}
+{"layout_sms": 120, "threads_per_sm": 1536, "blocks": 720, "tensor": "out", "numel": 262144, "corr_born": 0.0017855290579376782, "corr_trained": 0.0008518691791574437}
+{"layout_sms": 120, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 122, "threads_per_sm": 1536, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 122, "threads_per_sm": 1536, "blocks": 732, "tensor": "mix", "numel": 262144, "corr_born": 0.23389239106732782, "corr_trained": 0.01855559296832997}
+{"layout_sms": 122, "threads_per_sm": 1536, "blocks": 732, "tensor": "out", "numel": 262144, "corr_born": 0.00160386179828615, "corr_trained": 0.0004816884613040788}
+{"layout_sms": 122, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 124, "threads_per_sm": 1536, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 124, "threads_per_sm": 1536, "blocks": 744, "tensor": "mix", "numel": 262144, "corr_born": 0.23076739896082307, "corr_trained": 0.019904553267575995}
+{"layout_sms": 124, "threads_per_sm": 1536, "blocks": 744, "tensor": "out", "numel": 262144, "corr_born": 0.001057883725947694, "corr_trained": 0.0008422692042118491}
+{"layout_sms": 124, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 126, "threads_per_sm": 1536, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 126, "threads_per_sm": 1536, "blocks": 756, "tensor": "mix", "numel": 262144, "corr_born": 0.23244439187993454, "corr_trained": 0.02015915476105009}
+{"layout_sms": 126, "threads_per_sm": 1536, "blocks": 756, "tensor": "out", "numel": 262144, "corr_born": 0.00041205656567813525, "corr_trained": -0.0004169800453430607}
+{"layout_sms": 126, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 128, "threads_per_sm": 1536, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 128, "threads_per_sm": 1536, "blocks": 768, "tensor": "mix", "numel": 262144, "corr_born": 0.23335983654894352, "corr_trained": 0.02030507417961272}
+{"layout_sms": 128, "threads_per_sm": 1536, "blocks": 768, "tensor": "out", "numel": 262144, "corr_born": -0.0015728116790172748, "corr_trained": 3.2741000360255314e-05}
+{"layout_sms": 128, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 130, "threads_per_sm": 1536, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 130, "threads_per_sm": 1536, "blocks": 780, "tensor": "mix", "numel": 262144, "corr_born": 0.23478829634200604, "corr_trained": 0.01951827233425849}
+{"layout_sms": 130, "threads_per_sm": 1536, "blocks": 780, "tensor": "out", "numel": 262144, "corr_born": -0.00015860888211358798, "corr_trained": -8.984989747648296e-05}
+{"layout_sms": 130, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 132, "threads_per_sm": 1536, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 132, "threads_per_sm": 1536, "blocks": 792, "tensor": "mix", "numel": 262144, "corr_born": 0.23151416711564507, "corr_trained": 0.018058639705073286}
+{"layout_sms": 132, "threads_per_sm": 1536, "blocks": 792, "tensor": "out", "numel": 262144, "corr_born": 0.0015606576614133009, "corr_trained": 0.00027604196745096627}
+{"layout_sms": 132, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 134, "threads_per_sm": 1536, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 134, "threads_per_sm": 1536, "blocks": 804, "tensor": "mix", "numel": 262144, "corr_born": 0.2328310355360495, "corr_trained": 0.01735007260374654}
+{"layout_sms": 134, "threads_per_sm": 1536, "blocks": 804, "tensor": "out", "numel": 262144, "corr_born": -0.0007023000023389388, "corr_trained": -0.00015348617455149358}
+{"layout_sms": 134, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 136, "threads_per_sm": 1536, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 136, "threads_per_sm": 1536, "blocks": 816, "tensor": "mix", "numel": 262144, "corr_born": 0.23054444247859446, "corr_trained": 0.017340460362001937}
+{"layout_sms": 136, "threads_per_sm": 1536, "blocks": 816, "tensor": "out", "numel": 262144, "corr_born": -8.53614340248714e-05, "corr_trained": -0.00038491555316927823}
+{"layout_sms": 136, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 138, "threads_per_sm": 1536, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 138, "threads_per_sm": 1536, "blocks": 828, "tensor": "mix", "numel": 262144, "corr_born": 0.23250608351147203, "corr_trained": 0.017874934169724705}
+{"layout_sms": 138, "threads_per_sm": 1536, "blocks": 828, "tensor": "out", "numel": 262144, "corr_born": 0.00024153928365256092, "corr_trained": -0.0006742851469334916}
+{"layout_sms": 138, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 140, "threads_per_sm": 1536, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 140, "threads_per_sm": 1536, "blocks": 840, "tensor": "mix", "numel": 262144, "corr_born": 0.23270719867580075, "corr_trained": 0.017862836925760423}
+{"layout_sms": 140, "threads_per_sm": 1536, "blocks": 840, "tensor": "out", "numel": 262144, "corr_born": 0.0008605874882830531, "corr_trained": -0.000593730941986853}
+{"layout_sms": 140, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 142, "threads_per_sm": 1536, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 142, "threads_per_sm": 1536, "blocks": 852, "tensor": "mix", "numel": 262144, "corr_born": 0.2340903237105954, "corr_trained": 0.01866155290887695}
+{"layout_sms": 142, "threads_per_sm": 1536, "blocks": 852, "tensor": "out", "numel": 262144, "corr_born": 0.0007550347098810567, "corr_trained": -0.0008386967224906578}
+{"layout_sms": 142, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 144, "threads_per_sm": 1536, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 144, "threads_per_sm": 1536, "blocks": 864, "tensor": "mix", "numel": 262144, "corr_born": 0.23324324152020404, "corr_trained": 0.017826108359593595}
+{"layout_sms": 144, "threads_per_sm": 1536, "blocks": 864, "tensor": "out", "numel": 262144, "corr_born": -0.00019823530515841812, "corr_trained": -0.00047834230846775333}
+{"layout_sms": 144, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 146, "threads_per_sm": 1536, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 146, "threads_per_sm": 1536, "blocks": 876, "tensor": "mix", "numel": 262144, "corr_born": 0.2325221121507168, "corr_trained": 0.017079810587692753}
+{"layout_sms": 146, "threads_per_sm": 1536, "blocks": 876, "tensor": "out", "numel": 262144, "corr_born": -6.624182813317817e-05, "corr_trained": -0.0005310172325069203}
+{"layout_sms": 146, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 148, "threads_per_sm": 1536, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 148, "threads_per_sm": 1536, "blocks": 888, "tensor": "mix", "numel": 262144, "corr_born": 0.23160282824832293, "corr_trained": 0.01789016894877256}
+{"layout_sms": 148, "threads_per_sm": 1536, "blocks": 888, "tensor": "out", "numel": 262144, "corr_born": 0.001539336557376864, "corr_trained": -0.0005848731327770006}
+{"layout_sms": 148, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 150, "threads_per_sm": 1536, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 150, "threads_per_sm": 1536, "blocks": 900, "tensor": "mix", "numel": 262144, "corr_born": 0.2329463025173905, "corr_trained": 0.017753433131412515}
+{"layout_sms": 150, "threads_per_sm": 1536, "blocks": 900, "tensor": "out", "numel": 262144, "corr_born": -0.0007674839643224544, "corr_trained": -0.0011060375501402283}
+{"layout_sms": 150, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 152, "threads_per_sm": 1536, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 152, "threads_per_sm": 1536, "blocks": 912, "tensor": "mix", "numel": 262144, "corr_born": 0.23301396149361234, "corr_trained": 0.017710257601184238}
+{"layout_sms": 152, "threads_per_sm": 1536, "blocks": 912, "tensor": "out", "numel": 262144, "corr_born": 0.0008014700648060597, "corr_trained": -0.0010584089374056172}
+{"layout_sms": 152, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 154, "threads_per_sm": 1536, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 154, "threads_per_sm": 1536, "blocks": 924, "tensor": "mix", "numel": 262144, "corr_born": 0.23250094568037344, "corr_trained": 0.017862508532130405}
+{"layout_sms": 154, "threads_per_sm": 1536, "blocks": 924, "tensor": "out", "numel": 262144, "corr_born": 8.043703348204993e-05, "corr_trained": -0.0013033912072446937}
+{"layout_sms": 154, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 156, "threads_per_sm": 1536, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 156, "threads_per_sm": 1536, "blocks": 936, "tensor": "mix", "numel": 262144, "corr_born": 0.23210839411366088, "corr_trained": 0.0178756973456771}
+{"layout_sms": 156, "threads_per_sm": 1536, "blocks": 936, "tensor": "out", "numel": 262144, "corr_born": 0.0010800268026507315, "corr_trained": -0.0016306833439847358}
+{"layout_sms": 156, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 158, "threads_per_sm": 1536, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 158, "threads_per_sm": 1536, "blocks": 948, "tensor": "mix", "numel": 262144, "corr_born": 0.23125755975006215, "corr_trained": 0.018120012497936395}
+{"layout_sms": 158, "threads_per_sm": 1536, "blocks": 948, "tensor": "out", "numel": 262144, "corr_born": 0.0008656279072223796, "corr_trained": -0.0015941649255376406}
+{"layout_sms": 158, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 160, "threads_per_sm": 1536, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 160, "threads_per_sm": 1536, "blocks": 960, "tensor": "mix", "numel": 262144, "corr_born": 0.2313644130148987, "corr_trained": 0.01817387787183887}
+{"layout_sms": 160, "threads_per_sm": 1536, "blocks": 960, "tensor": "out", "numel": 262144, "corr_born": -0.00023925742524767097, "corr_trained": -0.0012670942642230567}
+{"layout_sms": 160, "threads_per_sm": 1536, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 20, "threads_per_sm": 2048, "blocks": 160, "tensor": "emb", "numel": 65536, "corr_born": 0.627252328226367, "corr_trained": 0.14357005075259693, "corr_unseen_rows": 0.4986799101421626, "unseen_rows": 178}
+{"layout_sms": 20, "threads_per_sm": 2048, "blocks": 160, "tensor": "mix", "numel": 262144, "corr_born": 0.15789227586685803, "corr_trained": 0.013741063054032358}
+{"layout_sms": 20, "threads_per_sm": 2048, "blocks": 160, "tensor": "out", "numel": 262144, "corr_born": 0.1581832083861027, "corr_trained": 0.005026265816052119}
+{"layout_sms": 20, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.9999999999999687, "corr_trained": 0.3295897833658741}
+{"layout_sms": 22, "threads_per_sm": 2048, "blocks": 176, "tensor": "emb", "numel": 65536, "corr_born": 0.69257547369937, "corr_trained": 0.14811613436418342, "corr_unseen_rows": 0.5802204856406479, "unseen_rows": 178}
+{"layout_sms": 22, "threads_per_sm": 2048, "blocks": 176, "tensor": "mix", "numel": 262144, "corr_born": 0.17175194522738244, "corr_trained": 0.013990056383670358}
+{"layout_sms": 22, "threads_per_sm": 2048, "blocks": 176, "tensor": "out", "numel": 262144, "corr_born": 0.16958606913247914, "corr_trained": 0.00529943093829316}
+{"layout_sms": 22, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.9999999999999687, "corr_trained": 0.3295897833658741}
+{"layout_sms": 24, "threads_per_sm": 2048, "blocks": 192, "tensor": "emb", "numel": 65536, "corr_born": 0.7525313185621435, "corr_trained": 0.15105428908673668, "corr_unseen_rows": 0.6597744426498585, "unseen_rows": 178}
+{"layout_sms": 24, "threads_per_sm": 2048, "blocks": 192, "tensor": "mix", "numel": 262144, "corr_born": 0.18792888600304558, "corr_trained": 0.016684047818505885}
+{"layout_sms": 24, "threads_per_sm": 2048, "blocks": 192, "tensor": "out", "numel": 262144, "corr_born": 0.18614191550332024, "corr_trained": 0.006677337733647987}
+{"layout_sms": 24, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.9999999999999687, "corr_trained": 0.3295897833658741}
+{"layout_sms": 26, "threads_per_sm": 2048, "blocks": 208, "tensor": "emb", "numel": 65536, "corr_born": 0.8148701238588184, "corr_trained": 0.154897410774304, "corr_unseen_rows": 0.7388762527915662, "unseen_rows": 178}
+{"layout_sms": 26, "threads_per_sm": 2048, "blocks": 208, "tensor": "mix", "numel": 262144, "corr_born": 0.20184104577200818, "corr_trained": 0.01810508033235121}
+{"layout_sms": 26, "threads_per_sm": 2048, "blocks": 208, "tensor": "out", "numel": 262144, "corr_born": 0.20274077276730926, "corr_trained": 0.007391062541294879}
+{"layout_sms": 26, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.9999999999999687, "corr_trained": 0.3295897833658741}
+{"layout_sms": 28, "threads_per_sm": 2048, "blocks": 224, "tensor": "emb", "numel": 65536, "corr_born": 0.8750644598919046, "corr_trained": 0.15685104819247753, "corr_unseen_rows": 0.8266767917975263, "unseen_rows": 178}
+{"layout_sms": 28, "threads_per_sm": 2048, "blocks": 224, "tensor": "mix", "numel": 262144, "corr_born": 0.2198817473281582, "corr_trained": 0.01952196493531993}
+{"layout_sms": 28, "threads_per_sm": 2048, "blocks": 224, "tensor": "out", "numel": 262144, "corr_born": 0.2157467641783617, "corr_trained": 0.009633653657770615}
+{"layout_sms": 28, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.9999999999999687, "corr_trained": 0.3295897833658741}
+{"layout_sms": 30, "threads_per_sm": 2048, "blocks": 240, "tensor": "emb", "numel": 65536, "corr_born": 0.999999999999969, "corr_trained": 0.17077557270349358, "corr_unseen_rows": 0.9999999999986655, "unseen_rows": 178}
+{"layout_sms": 30, "threads_per_sm": 2048, "blocks": 240, "tensor": "mix", "numel": 262144, "corr_born": 0.9999999999999696, "corr_trained": 0.08215892399714676}
+{"layout_sms": 30, "threads_per_sm": 2048, "blocks": 240, "tensor": "out", "numel": 262144, "corr_born": 0.9999999999999691, "corr_trained": 0.04166752711894496}
+{"layout_sms": 30, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.9999999999999687, "corr_trained": 0.3295897833658741}
+{"layout_sms": 32, "threads_per_sm": 2048, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 32, "threads_per_sm": 2048, "blocks": 256, "tensor": "mix", "numel": 262144, "corr_born": 0.2349873279089688, "corr_trained": 0.01918807215864015}
+{"layout_sms": 32, "threads_per_sm": 2048, "blocks": 256, "tensor": "out", "numel": 262144, "corr_born": 0.0007649158694400537, "corr_trained": 4.501784661709948e-05}
+{"layout_sms": 32, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 34, "threads_per_sm": 2048, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 34, "threads_per_sm": 2048, "blocks": 272, "tensor": "mix", "numel": 262144, "corr_born": 0.2355643291735229, "corr_trained": 0.019520959397199812}
+{"layout_sms": 34, "threads_per_sm": 2048, "blocks": 272, "tensor": "out", "numel": 262144, "corr_born": 0.0032184577640957225, "corr_trained": 0.0018295498726773399}
+{"layout_sms": 34, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 36, "threads_per_sm": 2048, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 36, "threads_per_sm": 2048, "blocks": 288, "tensor": "mix", "numel": 262144, "corr_born": 0.23438976217469443, "corr_trained": 0.019865781866571664}
+{"layout_sms": 36, "threads_per_sm": 2048, "blocks": 288, "tensor": "out", "numel": 262144, "corr_born": -0.005507441758104261, "corr_trained": 0.0017363528461006876}
+{"layout_sms": 36, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 38, "threads_per_sm": 2048, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 38, "threads_per_sm": 2048, "blocks": 304, "tensor": "mix", "numel": 262144, "corr_born": 0.23737258580926646, "corr_trained": 0.019158305462558152}
+{"layout_sms": 38, "threads_per_sm": 2048, "blocks": 304, "tensor": "out", "numel": 262144, "corr_born": -0.0004477879318345396, "corr_trained": 0.000542249185746302}
+{"layout_sms": 38, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 40, "threads_per_sm": 2048, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 40, "threads_per_sm": 2048, "blocks": 320, "tensor": "mix", "numel": 262144, "corr_born": 0.2395878585282648, "corr_trained": 0.018652294740931132}
+{"layout_sms": 40, "threads_per_sm": 2048, "blocks": 320, "tensor": "out", "numel": 262144, "corr_born": -0.0011682027086742023, "corr_trained": -3.2274008813818005e-05}
+{"layout_sms": 40, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 42, "threads_per_sm": 2048, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 42, "threads_per_sm": 2048, "blocks": 336, "tensor": "mix", "numel": 262144, "corr_born": 0.23443309884279834, "corr_trained": 0.019037515470017214}
+{"layout_sms": 42, "threads_per_sm": 2048, "blocks": 336, "tensor": "out", "numel": 262144, "corr_born": -0.002531726897344027, "corr_trained": 0.0009790889015831254}
+{"layout_sms": 42, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 44, "threads_per_sm": 2048, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 44, "threads_per_sm": 2048, "blocks": 352, "tensor": "mix", "numel": 262144, "corr_born": 0.23505054441956755, "corr_trained": 0.018958275645837096}
+{"layout_sms": 44, "threads_per_sm": 2048, "blocks": 352, "tensor": "out", "numel": 262144, "corr_born": -0.004163091477738762, "corr_trained": 0.0017415094583621297}
+{"layout_sms": 44, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 46, "threads_per_sm": 2048, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 46, "threads_per_sm": 2048, "blocks": 368, "tensor": "mix", "numel": 262144, "corr_born": 0.23328864923295817, "corr_trained": 0.020713220136926107}
+{"layout_sms": 46, "threads_per_sm": 2048, "blocks": 368, "tensor": "out", "numel": 262144, "corr_born": -0.002463568725870171, "corr_trained": 0.001599724967893964}
+{"layout_sms": 46, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 48, "threads_per_sm": 2048, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 48, "threads_per_sm": 2048, "blocks": 384, "tensor": "mix", "numel": 262144, "corr_born": 0.23659944740424063, "corr_trained": 0.019729385516081114}
+{"layout_sms": 48, "threads_per_sm": 2048, "blocks": 384, "tensor": "out", "numel": 262144, "corr_born": -0.00422020698926788, "corr_trained": 0.0017168261508494053}
+{"layout_sms": 48, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 50, "threads_per_sm": 2048, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 50, "threads_per_sm": 2048, "blocks": 400, "tensor": "mix", "numel": 262144, "corr_born": 0.23607048126677144, "corr_trained": 0.01878088947913658}
+{"layout_sms": 50, "threads_per_sm": 2048, "blocks": 400, "tensor": "out", "numel": 262144, "corr_born": -0.0006564628415445893, "corr_trained": 0.0009758962583107809}
+{"layout_sms": 50, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 52, "threads_per_sm": 2048, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 52, "threads_per_sm": 2048, "blocks": 416, "tensor": "mix", "numel": 262144, "corr_born": 0.2368907683800517, "corr_trained": 0.018896289125867362}
+{"layout_sms": 52, "threads_per_sm": 2048, "blocks": 416, "tensor": "out", "numel": 262144, "corr_born": -0.001340590435313582, "corr_trained": 0.0004482930235703557}
+{"layout_sms": 52, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 54, "threads_per_sm": 2048, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 54, "threads_per_sm": 2048, "blocks": 432, "tensor": "mix", "numel": 262144, "corr_born": 0.23620443031238025, "corr_trained": 0.0191774491785941}
+{"layout_sms": 54, "threads_per_sm": 2048, "blocks": 432, "tensor": "out", "numel": 262144, "corr_born": -0.0010455998313717262, "corr_trained": -0.0009969895622018935}
+{"layout_sms": 54, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 56, "threads_per_sm": 2048, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 56, "threads_per_sm": 2048, "blocks": 448, "tensor": "mix", "numel": 262144, "corr_born": 0.23605341083797113, "corr_trained": 0.019461547348503895}
+{"layout_sms": 56, "threads_per_sm": 2048, "blocks": 448, "tensor": "out", "numel": 262144, "corr_born": -0.0008872199858871436, "corr_trained": 0.0005940775903558885}
+{"layout_sms": 56, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 58, "threads_per_sm": 2048, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 58, "threads_per_sm": 2048, "blocks": 464, "tensor": "mix", "numel": 262144, "corr_born": 0.2386808099057831, "corr_trained": 0.020660521521970163}
+{"layout_sms": 58, "threads_per_sm": 2048, "blocks": 464, "tensor": "out", "numel": 262144, "corr_born": -0.0023264135571378908, "corr_trained": 0.0002645963643196316}
+{"layout_sms": 58, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 60, "threads_per_sm": 2048, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 60, "threads_per_sm": 2048, "blocks": 480, "tensor": "mix", "numel": 262144, "corr_born": 0.23493693306364313, "corr_trained": 0.020567148933201326}
+{"layout_sms": 60, "threads_per_sm": 2048, "blocks": 480, "tensor": "out", "numel": 262144, "corr_born": 0.0006595094270161421, "corr_trained": 0.0005572368842756559}
+{"layout_sms": 60, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 62, "threads_per_sm": 2048, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 62, "threads_per_sm": 2048, "blocks": 496, "tensor": "mix", "numel": 262144, "corr_born": 0.23528096902505474, "corr_trained": 0.021145922613865848}
+{"layout_sms": 62, "threads_per_sm": 2048, "blocks": 496, "tensor": "out", "numel": 262144, "corr_born": 0.001525818551949384, "corr_trained": 0.001704986199490294}
+{"layout_sms": 62, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 64, "threads_per_sm": 2048, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 64, "threads_per_sm": 2048, "blocks": 512, "tensor": "mix", "numel": 262144, "corr_born": 0.23638698001863348, "corr_trained": 0.01796942813911506}
+{"layout_sms": 64, "threads_per_sm": 2048, "blocks": 512, "tensor": "out", "numel": 262144, "corr_born": 0.0016572150696177476, "corr_trained": 0.0015391963649406743}
+{"layout_sms": 64, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 66, "threads_per_sm": 2048, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 66, "threads_per_sm": 2048, "blocks": 528, "tensor": "mix", "numel": 262144, "corr_born": 0.23513955010757584, "corr_trained": 0.020509915952079384}
+{"layout_sms": 66, "threads_per_sm": 2048, "blocks": 528, "tensor": "out", "numel": 262144, "corr_born": -0.0005024686456626378, "corr_trained": 0.0011235773421515076}
+{"layout_sms": 66, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 68, "threads_per_sm": 2048, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 68, "threads_per_sm": 2048, "blocks": 544, "tensor": "mix", "numel": 262144, "corr_born": 0.23627023007147122, "corr_trained": 0.019343039294531753}
+{"layout_sms": 68, "threads_per_sm": 2048, "blocks": 544, "tensor": "out", "numel": 262144, "corr_born": -0.0003082968104706925, "corr_trained": 0.0009916259589624527}
+{"layout_sms": 68, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 70, "threads_per_sm": 2048, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 70, "threads_per_sm": 2048, "blocks": 560, "tensor": "mix", "numel": 262144, "corr_born": 0.23418030391244235, "corr_trained": 0.020166908582012505}
+{"layout_sms": 70, "threads_per_sm": 2048, "blocks": 560, "tensor": "out", "numel": 262144, "corr_born": 0.002071297752236132, "corr_trained": 0.0018997947477563037}
+{"layout_sms": 70, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 72, "threads_per_sm": 2048, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 72, "threads_per_sm": 2048, "blocks": 576, "tensor": "mix", "numel": 262144, "corr_born": 0.23516687367980646, "corr_trained": 0.01847575982561003}
+{"layout_sms": 72, "threads_per_sm": 2048, "blocks": 576, "tensor": "out", "numel": 262144, "corr_born": 0.0022316031868527906, "corr_trained": 0.0017884471622452891}
+{"layout_sms": 72, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 74, "threads_per_sm": 2048, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 74, "threads_per_sm": 2048, "blocks": 592, "tensor": "mix", "numel": 262144, "corr_born": 0.23387837988772558, "corr_trained": 0.020913793124506825}
+{"layout_sms": 74, "threads_per_sm": 2048, "blocks": 592, "tensor": "out", "numel": 262144, "corr_born": 0.0006552377952164561, "corr_trained": -0.00026420427376710017}
+{"layout_sms": 74, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 76, "threads_per_sm": 2048, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 76, "threads_per_sm": 2048, "blocks": 608, "tensor": "mix", "numel": 262144, "corr_born": 0.2343729927002896, "corr_trained": 0.020028641162751375}
+{"layout_sms": 76, "threads_per_sm": 2048, "blocks": 608, "tensor": "out", "numel": 262144, "corr_born": -0.0002633032838323357, "corr_trained": 0.00010850468021616438}
+{"layout_sms": 76, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 78, "threads_per_sm": 2048, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 78, "threads_per_sm": 2048, "blocks": 624, "tensor": "mix", "numel": 262144, "corr_born": 0.2330995897244455, "corr_trained": 0.01711086308230303}
+{"layout_sms": 78, "threads_per_sm": 2048, "blocks": 624, "tensor": "out", "numel": 262144, "corr_born": -0.0004147790603825948, "corr_trained": 0.00023523360077099556}
+{"layout_sms": 78, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 80, "threads_per_sm": 2048, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 80, "threads_per_sm": 2048, "blocks": 640, "tensor": "mix", "numel": 262144, "corr_born": 0.2366487793042653, "corr_trained": 0.019751636009404737}
+{"layout_sms": 80, "threads_per_sm": 2048, "blocks": 640, "tensor": "out", "numel": 262144, "corr_born": 0.0028780690462289447, "corr_trained": 0.00041040586117421275}
+{"layout_sms": 80, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 82, "threads_per_sm": 2048, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 82, "threads_per_sm": 2048, "blocks": 656, "tensor": "mix", "numel": 262144, "corr_born": 0.23485808565070868, "corr_trained": 0.01862890180120805}
+{"layout_sms": 82, "threads_per_sm": 2048, "blocks": 656, "tensor": "out", "numel": 262144, "corr_born": -0.0005209359771033619, "corr_trained": 0.001141687295606993}
+{"layout_sms": 82, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 84, "threads_per_sm": 2048, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 84, "threads_per_sm": 2048, "blocks": 672, "tensor": "mix", "numel": 262144, "corr_born": 0.2350877385281171, "corr_trained": 0.01933529676330412}
+{"layout_sms": 84, "threads_per_sm": 2048, "blocks": 672, "tensor": "out", "numel": 262144, "corr_born": 0.0024219234614369267, "corr_trained": 0.00021364585641114325}
+{"layout_sms": 84, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 86, "threads_per_sm": 2048, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 86, "threads_per_sm": 2048, "blocks": 688, "tensor": "mix", "numel": 262144, "corr_born": 0.23152612156051325, "corr_trained": 0.01721321621292008}
+{"layout_sms": 86, "threads_per_sm": 2048, "blocks": 688, "tensor": "out", "numel": 262144, "corr_born": 0.0010521862214497415, "corr_trained": -2.67583920829787e-05}
+{"layout_sms": 86, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 88, "threads_per_sm": 2048, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 88, "threads_per_sm": 2048, "blocks": 704, "tensor": "mix", "numel": 262144, "corr_born": 0.23370554390521198, "corr_trained": 0.01872201167660613}
+{"layout_sms": 88, "threads_per_sm": 2048, "blocks": 704, "tensor": "out", "numel": 262144, "corr_born": 0.003136660795519889, "corr_trained": 0.0007910052508876646}
+{"layout_sms": 88, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 90, "threads_per_sm": 2048, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 90, "threads_per_sm": 2048, "blocks": 720, "tensor": "mix", "numel": 262144, "corr_born": 0.23341530195880913, "corr_trained": 0.018131332365699856}
+{"layout_sms": 90, "threads_per_sm": 2048, "blocks": 720, "tensor": "out", "numel": 262144, "corr_born": 0.0017855290579376782, "corr_trained": 0.0008518691791574437}
+{"layout_sms": 90, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 92, "threads_per_sm": 2048, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 92, "threads_per_sm": 2048, "blocks": 736, "tensor": "mix", "numel": 262144, "corr_born": 0.23264350840815093, "corr_trained": 0.01991164961248013}
+{"layout_sms": 92, "threads_per_sm": 2048, "blocks": 736, "tensor": "out", "numel": 262144, "corr_born": -0.0008214563939654711, "corr_trained": 0.0001182123399091466}
+{"layout_sms": 92, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 94, "threads_per_sm": 2048, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 94, "threads_per_sm": 2048, "blocks": 752, "tensor": "mix", "numel": 262144, "corr_born": 0.23343649426635985, "corr_trained": 0.018479786752066223}
+{"layout_sms": 94, "threads_per_sm": 2048, "blocks": 752, "tensor": "out", "numel": 262144, "corr_born": 0.0014353344468617632, "corr_trained": 0.00021329365324941756}
+{"layout_sms": 94, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 96, "threads_per_sm": 2048, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 96, "threads_per_sm": 2048, "blocks": 768, "tensor": "mix", "numel": 262144, "corr_born": 0.23335983654894352, "corr_trained": 0.02030507417961272}
+{"layout_sms": 96, "threads_per_sm": 2048, "blocks": 768, "tensor": "out", "numel": 262144, "corr_born": -0.0015728116790172748, "corr_trained": 3.2741000360255314e-05}
+{"layout_sms": 96, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 98, "threads_per_sm": 2048, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 98, "threads_per_sm": 2048, "blocks": 784, "tensor": "mix", "numel": 262144, "corr_born": 0.23310334517445588, "corr_trained": 0.02027396962303035}
+{"layout_sms": 98, "threads_per_sm": 2048, "blocks": 784, "tensor": "out", "numel": 262144, "corr_born": 0.00016424277355682498, "corr_trained": 0.00010569235571877777}
+{"layout_sms": 98, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 100, "threads_per_sm": 2048, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 100, "threads_per_sm": 2048, "blocks": 800, "tensor": "mix", "numel": 262144, "corr_born": 0.23260388884813615, "corr_trained": 0.017661014422447018}
+{"layout_sms": 100, "threads_per_sm": 2048, "blocks": 800, "tensor": "out", "numel": 262144, "corr_born": 0.0013125682046287537, "corr_trained": -0.00011132653305288498}
+{"layout_sms": 100, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 102, "threads_per_sm": 2048, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 102, "threads_per_sm": 2048, "blocks": 816, "tensor": "mix", "numel": 262144, "corr_born": 0.23054444247859446, "corr_trained": 0.017340460362001937}
+{"layout_sms": 102, "threads_per_sm": 2048, "blocks": 816, "tensor": "out", "numel": 262144, "corr_born": -8.53614340248714e-05, "corr_trained": -0.00038491555316927823}
+{"layout_sms": 102, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 104, "threads_per_sm": 2048, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 104, "threads_per_sm": 2048, "blocks": 832, "tensor": "mix", "numel": 262144, "corr_born": 0.2315383426486517, "corr_trained": 0.01670556144805989}
+{"layout_sms": 104, "threads_per_sm": 2048, "blocks": 832, "tensor": "out", "numel": 262144, "corr_born": 0.0013263910579438929, "corr_trained": -0.0003422258380555945}
+{"layout_sms": 104, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 106, "threads_per_sm": 2048, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 106, "threads_per_sm": 2048, "blocks": 848, "tensor": "mix", "numel": 262144, "corr_born": 0.23189662627505403, "corr_trained": 0.01737334078227762}
+{"layout_sms": 106, "threads_per_sm": 2048, "blocks": 848, "tensor": "out", "numel": 262144, "corr_born": -0.0006578118855668718, "corr_trained": -0.0009759128897501383}
+{"layout_sms": 106, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 108, "threads_per_sm": 2048, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 108, "threads_per_sm": 2048, "blocks": 864, "tensor": "mix", "numel": 262144, "corr_born": 0.23324324152020404, "corr_trained": 0.017826108359593595}
+{"layout_sms": 108, "threads_per_sm": 2048, "blocks": 864, "tensor": "out", "numel": 262144, "corr_born": -0.00019823530515841812, "corr_trained": -0.00047834230846775333}
+{"layout_sms": 108, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 110, "threads_per_sm": 2048, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 110, "threads_per_sm": 2048, "blocks": 880, "tensor": "mix", "numel": 262144, "corr_born": 0.23232279156787908, "corr_trained": 0.01880312845797776}
+{"layout_sms": 110, "threads_per_sm": 2048, "blocks": 880, "tensor": "out", "numel": 262144, "corr_born": 0.0009811121710261359, "corr_trained": -0.0006411486783767129}
+{"layout_sms": 110, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 112, "threads_per_sm": 2048, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 112, "threads_per_sm": 2048, "blocks": 896, "tensor": "mix", "numel": 262144, "corr_born": 0.23128861452413185, "corr_trained": 0.016405122887568437}
+{"layout_sms": 112, "threads_per_sm": 2048, "blocks": 896, "tensor": "out", "numel": 262144, "corr_born": -0.00016299034798134956, "corr_trained": -0.0009677454986294079}
+{"layout_sms": 112, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 114, "threads_per_sm": 2048, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 114, "threads_per_sm": 2048, "blocks": 912, "tensor": "mix", "numel": 262144, "corr_born": 0.23301396149361234, "corr_trained": 0.017710257601184238}
+{"layout_sms": 114, "threads_per_sm": 2048, "blocks": 912, "tensor": "out", "numel": 262144, "corr_born": 0.0008014700648060597, "corr_trained": -0.0010584089374056172}
+{"layout_sms": 114, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 116, "threads_per_sm": 2048, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 116, "threads_per_sm": 2048, "blocks": 928, "tensor": "mix", "numel": 262144, "corr_born": 0.23172173587103115, "corr_trained": 0.018190095410825884}
+{"layout_sms": 116, "threads_per_sm": 2048, "blocks": 928, "tensor": "out", "numel": 262144, "corr_born": 0.0007764748353011521, "corr_trained": -0.001228845755908066}
+{"layout_sms": 116, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 118, "threads_per_sm": 2048, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 118, "threads_per_sm": 2048, "blocks": 944, "tensor": "mix", "numel": 262144, "corr_born": 0.23236648522576672, "corr_trained": 0.017134748769167225}
+{"layout_sms": 118, "threads_per_sm": 2048, "blocks": 944, "tensor": "out", "numel": 262144, "corr_born": -0.0002479155984016983, "corr_trained": -0.0017269479222612935}
+{"layout_sms": 118, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 120, "threads_per_sm": 2048, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 120, "threads_per_sm": 2048, "blocks": 960, "tensor": "mix", "numel": 262144, "corr_born": 0.2313644130148987, "corr_trained": 0.01817387787183887}
+{"layout_sms": 120, "threads_per_sm": 2048, "blocks": 960, "tensor": "out", "numel": 262144, "corr_born": -0.00023925742524767097, "corr_trained": -0.0012670942642230567}
+{"layout_sms": 120, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 122, "threads_per_sm": 2048, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 122, "threads_per_sm": 2048, "blocks": 976, "tensor": "mix", "numel": 262144, "corr_born": 0.2312004393308463, "corr_trained": 0.017803599568948964}
+{"layout_sms": 122, "threads_per_sm": 2048, "blocks": 976, "tensor": "out", "numel": 262144, "corr_born": -0.00031775924736764636, "corr_trained": -0.0005688029329616545}
+{"layout_sms": 122, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 124, "threads_per_sm": 2048, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 124, "threads_per_sm": 2048, "blocks": 992, "tensor": "mix", "numel": 262144, "corr_born": 0.2319092994479546, "corr_trained": 0.01795382356962252}
+{"layout_sms": 124, "threads_per_sm": 2048, "blocks": 992, "tensor": "out", "numel": 262144, "corr_born": -0.0005098260816838015, "corr_trained": -0.00013170859634413702}
+{"layout_sms": 124, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 126, "threads_per_sm": 2048, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 126, "threads_per_sm": 2048, "blocks": 1008, "tensor": "mix", "numel": 262144, "corr_born": 0.23208016052237407, "corr_trained": 0.01823527840091112}
+{"layout_sms": 126, "threads_per_sm": 2048, "blocks": 1008, "tensor": "out", "numel": 262144, "corr_born": 0.00016194508099226412, "corr_trained": -0.0005980570749740745}
+{"layout_sms": 126, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 128, "threads_per_sm": 2048, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 128, "threads_per_sm": 2048, "blocks": 1024, "tensor": "mix", "numel": 262144, "corr_born": 0.2322524401158928, "corr_trained": 0.017931057538415562}
+{"layout_sms": 128, "threads_per_sm": 2048, "blocks": 1024, "tensor": "out", "numel": 262144, "corr_born": 4.7517613815082786e-05, "corr_trained": -0.0017918892434903152}
+{"layout_sms": 128, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 130, "threads_per_sm": 2048, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 130, "threads_per_sm": 2048, "blocks": 1024, "tensor": "mix", "numel": 262144, "corr_born": 0.2322524401158928, "corr_trained": 0.017931057538415562}
+{"layout_sms": 130, "threads_per_sm": 2048, "blocks": 1024, "tensor": "out", "numel": 262144, "corr_born": 4.7517613815082786e-05, "corr_trained": -0.0017918892434903152}
+{"layout_sms": 130, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 132, "threads_per_sm": 2048, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 132, "threads_per_sm": 2048, "blocks": 1024, "tensor": "mix", "numel": 262144, "corr_born": 0.2322524401158928, "corr_trained": 0.017931057538415562}
+{"layout_sms": 132, "threads_per_sm": 2048, "blocks": 1024, "tensor": "out", "numel": 262144, "corr_born": 4.7517613815082786e-05, "corr_trained": -0.0017918892434903152}
+{"layout_sms": 132, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 134, "threads_per_sm": 2048, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 134, "threads_per_sm": 2048, "blocks": 1024, "tensor": "mix", "numel": 262144, "corr_born": 0.2322524401158928, "corr_trained": 0.017931057538415562}
+{"layout_sms": 134, "threads_per_sm": 2048, "blocks": 1024, "tensor": "out", "numel": 262144, "corr_born": 4.7517613815082786e-05, "corr_trained": -0.0017918892434903152}
+{"layout_sms": 134, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 136, "threads_per_sm": 2048, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 136, "threads_per_sm": 2048, "blocks": 1024, "tensor": "mix", "numel": 262144, "corr_born": 0.2322524401158928, "corr_trained": 0.017931057538415562}
+{"layout_sms": 136, "threads_per_sm": 2048, "blocks": 1024, "tensor": "out", "numel": 262144, "corr_born": 4.7517613815082786e-05, "corr_trained": -0.0017918892434903152}
+{"layout_sms": 136, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 138, "threads_per_sm": 2048, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 138, "threads_per_sm": 2048, "blocks": 1024, "tensor": "mix", "numel": 262144, "corr_born": 0.2322524401158928, "corr_trained": 0.017931057538415562}
+{"layout_sms": 138, "threads_per_sm": 2048, "blocks": 1024, "tensor": "out", "numel": 262144, "corr_born": 4.7517613815082786e-05, "corr_trained": -0.0017918892434903152}
+{"layout_sms": 138, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 140, "threads_per_sm": 2048, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 140, "threads_per_sm": 2048, "blocks": 1024, "tensor": "mix", "numel": 262144, "corr_born": 0.2322524401158928, "corr_trained": 0.017931057538415562}
+{"layout_sms": 140, "threads_per_sm": 2048, "blocks": 1024, "tensor": "out", "numel": 262144, "corr_born": 4.7517613815082786e-05, "corr_trained": -0.0017918892434903152}
+{"layout_sms": 140, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 142, "threads_per_sm": 2048, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 142, "threads_per_sm": 2048, "blocks": 1024, "tensor": "mix", "numel": 262144, "corr_born": 0.2322524401158928, "corr_trained": 0.017931057538415562}
+{"layout_sms": 142, "threads_per_sm": 2048, "blocks": 1024, "tensor": "out", "numel": 262144, "corr_born": 4.7517613815082786e-05, "corr_trained": -0.0017918892434903152}
+{"layout_sms": 142, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 144, "threads_per_sm": 2048, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 144, "threads_per_sm": 2048, "blocks": 1024, "tensor": "mix", "numel": 262144, "corr_born": 0.2322524401158928, "corr_trained": 0.017931057538415562}
+{"layout_sms": 144, "threads_per_sm": 2048, "blocks": 1024, "tensor": "out", "numel": 262144, "corr_born": 4.7517613815082786e-05, "corr_trained": -0.0017918892434903152}
+{"layout_sms": 144, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 146, "threads_per_sm": 2048, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 146, "threads_per_sm": 2048, "blocks": 1024, "tensor": "mix", "numel": 262144, "corr_born": 0.2322524401158928, "corr_trained": 0.017931057538415562}
+{"layout_sms": 146, "threads_per_sm": 2048, "blocks": 1024, "tensor": "out", "numel": 262144, "corr_born": 4.7517613815082786e-05, "corr_trained": -0.0017918892434903152}
+{"layout_sms": 146, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 148, "threads_per_sm": 2048, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 148, "threads_per_sm": 2048, "blocks": 1024, "tensor": "mix", "numel": 262144, "corr_born": 0.2322524401158928, "corr_trained": 0.017931057538415562}
+{"layout_sms": 148, "threads_per_sm": 2048, "blocks": 1024, "tensor": "out", "numel": 262144, "corr_born": 4.7517613815082786e-05, "corr_trained": -0.0017918892434903152}
+{"layout_sms": 148, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 150, "threads_per_sm": 2048, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 150, "threads_per_sm": 2048, "blocks": 1024, "tensor": "mix", "numel": 262144, "corr_born": 0.2322524401158928, "corr_trained": 0.017931057538415562}
+{"layout_sms": 150, "threads_per_sm": 2048, "blocks": 1024, "tensor": "out", "numel": 262144, "corr_born": 4.7517613815082786e-05, "corr_trained": -0.0017918892434903152}
+{"layout_sms": 150, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 152, "threads_per_sm": 2048, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 152, "threads_per_sm": 2048, "blocks": 1024, "tensor": "mix", "numel": 262144, "corr_born": 0.2322524401158928, "corr_trained": 0.017931057538415562}
+{"layout_sms": 152, "threads_per_sm": 2048, "blocks": 1024, "tensor": "out", "numel": 262144, "corr_born": 4.7517613815082786e-05, "corr_trained": -0.0017918892434903152}
+{"layout_sms": 152, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 154, "threads_per_sm": 2048, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 154, "threads_per_sm": 2048, "blocks": 1024, "tensor": "mix", "numel": 262144, "corr_born": 0.2322524401158928, "corr_trained": 0.017931057538415562}
+{"layout_sms": 154, "threads_per_sm": 2048, "blocks": 1024, "tensor": "out", "numel": 262144, "corr_born": 4.7517613815082786e-05, "corr_trained": -0.0017918892434903152}
+{"layout_sms": 154, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 156, "threads_per_sm": 2048, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 156, "threads_per_sm": 2048, "blocks": 1024, "tensor": "mix", "numel": 262144, "corr_born": 0.2322524401158928, "corr_trained": 0.017931057538415562}
+{"layout_sms": 156, "threads_per_sm": 2048, "blocks": 1024, "tensor": "out", "numel": 262144, "corr_born": 4.7517613815082786e-05, "corr_trained": -0.0017918892434903152}
+{"layout_sms": 156, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 158, "threads_per_sm": 2048, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 158, "threads_per_sm": 2048, "blocks": 1024, "tensor": "mix", "numel": 262144, "corr_born": 0.2322524401158928, "corr_trained": 0.017931057538415562}
+{"layout_sms": 158, "threads_per_sm": 2048, "blocks": 1024, "tensor": "out", "numel": 262144, "corr_born": 4.7517613815082786e-05, "corr_trained": -0.0017918892434903152}
+{"layout_sms": 158, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
+{"layout_sms": 160, "threads_per_sm": 2048, "blocks": 256, "tensor": "emb", "numel": 65536, "corr_born": 0.9365385532014567, "corr_trained": 0.1667958008524379, "corr_unseen_rows": 0.9088360408076004, "unseen_rows": 178}
+{"layout_sms": 160, "threads_per_sm": 2048, "blocks": 1024, "tensor": "mix", "numel": 262144, "corr_born": 0.2322524401158928, "corr_trained": 0.017931057538415562}
+{"layout_sms": 160, "threads_per_sm": 2048, "blocks": 1024, "tensor": "out", "numel": 262144, "corr_born": 4.7517613815082786e-05, "corr_trained": -0.0017918892434903152}
+{"layout_sms": 160, "threads_per_sm": 2048, "blocks": 64, "tensor": "pos", "numel": 16384, "corr_born": 0.003408336917918538, "corr_trained": -0.000676812994585442}
