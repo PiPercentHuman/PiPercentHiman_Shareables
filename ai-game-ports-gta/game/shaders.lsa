@@ -1,0 +1,263 @@
+; shaders.lsa - Beacon's console shaders in LSA assembly (SDK.md). build.py assembles them into beacon.pak.
+; On entry: r0 = u, r1 = v, r2 = time (s), r3 = X, r4 = Y. "mad d, a, b" is d = d + a * b.
+
+.shader sh_sea            ; c0 = grid lines on, c1/c2 = the grid's origin
+ldi r5, 0.06
+mul r6, r4, r5
+ldi r5, 0.9
+mad r6, r2, r5
+sin r6, r6
+ldi r5, 1.5
+mul r6, r6, r5
+ldi r5, 0.045
+mad r6, r3, r5
+ldi r5, 1.7
+mad r6, r2, r5
+sin r6, r6
+ldi r5, 0.035
+mul r6, r6, r5
+ldi r8, 0.04
+ldi r5, 0.08
+mad r8, r1, r5
+add r8, r8, r6
+ldi r9, 0.20
+ldi r5, 0.14
+mad r9, r1, r5
+add r9, r9, r6
+ldi r10, 0.34
+ldi r5, 0.18
+mad r10, r1, r5
+add r10, r10, r6
+ldu r11, 1
+sub r11, r3, r11
+ldi r5, 0.05
+mul r11, r11, r5
+frc r11, r11
+ldu r12, 2
+sub r12, r4, r12
+mul r12, r12, r5
+frc r12, r12
+ldi r5, 0.05
+slt r11, r11, r5
+slt r12, r12, r5
+max r11, r11, r12
+ldu r12, 0
+mul r11, r11, r12
+ldi r5, 0.05
+mad r8, r11, r5
+mad r9, r11, r5
+mad r10, r11, r5
+out r8, r9, r10
+
+.shader sh_reef           ; c0 = which rock (0..4)
+ldi r5, 0.5
+sub r6, r0, r5
+sub r7, r1, r5
+mul r8, r6, r6
+mad r8, r7, r7
+ldi r5, 17.0
+mul r9, r0, r5
+ldi r5, 11.0
+mad r9, r1, r5
+ldu r10, 0
+add r9, r9, r10
+sin r9, r9
+ldi r5, 0.025
+mul r9, r9, r5
+ldi r5, 0.16
+add r9, r9, r5
+sub r11, r9, r8
+kill r11
+ldi r5, 0.3
+mul r12, r1, r5
+ldi r5, 0.2
+mad r12, r0, r5
+ldi r13, 0.33
+add r13, r13, r12
+ldi r14, 0.27
+add r14, r14, r12
+ldi r15, 0.24
+add r15, r15, r12
+ldi r5, 0.03
+slt r6, r11, r5
+ldi r5, 0.45
+mad r13, r6, r5
+mad r14, r6, r5
+mad r15, r6, r5
+out r13, r14, r15
+
+.shader sh_harbour
+ldi r5, 4.0
+mul r6, r1, r5
+frc r6, r6
+ldi r5, 0.12
+slt r6, r6, r5
+ldi r7, 0.62
+ldi r8, 0.46
+ldi r9, 0.30
+ldi r5, -0.25
+mad r7, r6, r5
+mad r8, r6, r5
+mad r9, r6, r5
+ldi r5, 31.0
+mul r10, r0, r5
+ldi r5, 7.0
+mad r10, r1, r5
+sin r10, r10
+ldi r5, 0.04
+mad r7, r10, r5
+mad r8, r10, r5
+mad r9, r10, r5
+out r7, r8, r9
+
+.shader sh_boat           ; c1 = paint (0..2)
+ldi r5, 0.55
+sub r6, r0, r5
+ldi r5, 2.222
+mul r6, r6, r5
+ldi r5, 0.3
+sub r7, r1, r5
+ldi r5, 3.846
+mul r7, r7, r5
+mul r8, r6, r6
+mad r8, r7, r7
+ldi r5, 1.0
+sub r8, r5, r8
+ldi r5, 0.45
+sub r9, r0, r5
+ldi r5, 0.8
+sub r10, r5, r0
+min r9, r9, r10
+ldi r5, 0.5
+sub r10, r1, r5
+min r9, r9, r10
+ldi r5, 0.85
+sub r10, r5, r1
+min r9, r9, r10
+max r11, r8, r9
+kill r11
+ldu r12, 1
+ldi r13, 0.85
+ldi r5, -0.1
+mad r13, r12, r5
+ldi r14, 0.25
+ldi r5, 0.3
+mad r14, r12, r5
+ldi r15, 0.2
+ldi r5, 0.25
+mad r15, r12, r5
+ldi r5, 0.0
+slt r6, r9, r5
+ldi r5, 1.0
+sub r6, r5, r6
+ldi r5, 0.95
+sub r7, r5, r13
+mad r13, r6, r7
+sub r7, r5, r14
+mad r14, r6, r7
+sub r7, r5, r15
+mad r15, r6, r7
+out r13, r14, r15
+
+.shader sh_beam           ; drawn with additive blending
+ldi r5, 1.0
+sub r6, r5, r0
+mul r6, r6, r6
+sub r7, r5, r1
+min r7, r7, r1
+ldi r8, 3.0
+mul r7, r7, r8
+min r7, r7, r5
+mul r6, r6, r7
+ldi r8, 6.0
+mul r9, r2, r8
+ldi r8, 9.0
+mad r9, r0, r8
+sin r9, r9
+ldi r8, 0.15
+mul r9, r9, r8
+ldi r8, 0.85
+add r9, r9, r8
+mul r6, r6, r9
+ldi r8, 0.55
+mul r10, r6, r8
+ldi r8, 0.45
+mul r11, r6, r8
+ldi r8, 0.18
+mul r12, r6, r8
+out r10, r11, r12
+
+.shader sh_tower
+ldi r5, 0.5
+sub r6, r0, r5
+abs r6, r6
+ldi r7, 0.42
+ldi r5, -0.17
+mad r7, r1, r5
+sub r8, r7, r6
+kill r8
+ldi r5, 6.0
+mul r9, r1, r5
+flr r9, r9
+ldi r5, 0.5
+mul r9, r9, r5
+frc r9, r9
+ldi r5, 2.0
+mul r9, r9, r5
+ldi r10, 0.92
+ldi r5, -0.14
+mad r10, r9, r5
+ldi r11, 0.9
+ldi r5, -0.74
+mad r11, r9, r5
+ldi r12, 0.86
+ldi r5, -0.72
+mad r12, r9, r5
+ldi r5, 0.84
+slt r13, r5, r1
+ldi r5, 4.0
+mul r14, r2, r5
+sin r14, r14
+ldi r5, 0.1
+mul r14, r14, r5
+ldi r5, 0.9
+add r14, r14, r5
+ldi r5, 1.0
+sub r15, r5, r10
+mad r10, r13, r15
+ldi r5, 0.88
+mul r6, r14, r5
+sub r15, r6, r11
+mad r11, r13, r15
+ldi r5, 0.45
+mul r6, r14, r5
+sub r15, r6, r12
+mad r12, r13, r15
+out r10, r11, r12
+
+.shader sh_panel
+ldi r5, 1.0
+sub r6, r5, r0
+min r6, r6, r0
+sub r7, r5, r1
+min r7, r7, r1
+min r6, r6, r7
+ldi r5, 0.015
+slt r6, r6, r5
+ldi r7, 0.05
+ldi r8, 0.08
+ldi r9, 0.13
+ldi r5, 0.06
+mad r7, r1, r5
+mad r8, r1, r5
+mad r9, r1, r5
+ldi r5, 0.9
+sub r10, r5, r7
+mad r7, r6, r10
+ldi r5, 0.75
+sub r10, r5, r8
+mad r8, r6, r10
+ldi r5, 0.4
+sub r10, r5, r9
+mad r9, r6, r10
+out r7, r8, r9

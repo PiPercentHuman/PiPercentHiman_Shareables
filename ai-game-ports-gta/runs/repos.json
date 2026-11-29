@@ -1,0 +1,76 @@
+{
+ "measured": "2026-11-28T09:13:14",
+ "repos": {
+  "Marvisak/VIctory": {
+   "available": true,
+   "stars": 13900,
+   "forks": 2417,
+   "license": "GPL-3.0",
+   "pushed_at": "2026-11-25T23:27:48Z",
+   "created_at": "2026-11-23T21:47:25Z",
+   "commits_seen": 300,
+   "commits_crediting_claude": 109,
+   "models": {
+    "Claude Opus 5.5": 117,
+    "Claude Fable 5.2": 4,
+    "Claude Opus 5": 2,
+    "Claude Sonnet 5.5": 1
+   },
+   "oldest_seen": "2026-11-24T22:32:28Z",
+   "newest_seen": "2026-11-25T23:27:42Z"
+  },
+  "trustno1-coder/VIctory-NVIDIA": {
+   "available": true,
+   "stars": 4473,
+   "forks": 1586,
+   "license": "GPL-3.0",
+   "pushed_at": "2026-11-28T03:52:31Z",
+   "created_at": "2026-11-25T23:35:29Z",
+   "commits_seen": 300,
+   "commits_crediting_claude": 195,
+   "models": {
+    "Claude Opus 5.5": 172,
+    "Claude Fable 5.2": 18,
+    "Claude Sonnet 5.5": 3,
+    "Claude Sonnet 5": 2
+   },
+   "oldest_seen": "2026-11-25T20:01:37Z",
+   "newest_seen": "2026-11-28T03:51:18Z"
+  },
+  "fxceless/victory-fork": {
+   "available": true,
+   "stars": 3368,
+   "forks": 1015,
+   "license": "GPL-3.0",
+   "pushed_at": "2026-11-28T03:53:23Z",
+   "created_at": "2026-11-24T18:02:37Z",
+   "commits_seen": 300,
+   "commits_crediting_claude": 138,
+   "models": {
+    "Claude Fable 5.2": 116,
+    "Claude Opus 5.5": 22
+   },
+   "oldest_seen": "2026-11-24T00:43:06Z",
+   "newest_seen": "2026-11-28T03:53:17Z"
+  },
+  "readmet3xt-lab/foxhound": {
+   "available": true,
+   "stars": 113,
+   "forks": 33,
+   "license": "GPL-3.0",
+   "pushed_at": "2026-11-27T21:07:08Z",
+   "created_at": "2026-11-26T21:26:45Z",
+   "commits_seen": 2,
+   "commits_crediting_claude": 2,
+   "models": {
+    "Claude Opus 5.5": 2
+   },
+   "oldest_seen": "2026-11-27T19:50:32Z",
+   "newest_seen": "2026-11-27T21:06:57Z"
+  },
+  "ItsNotRexed/Leonida": {
+   "available": false,
+   "gh_exit": 1
+  }
+ }
+}
